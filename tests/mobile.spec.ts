@@ -237,6 +237,20 @@ for (const width of [320, 375, 390, 430, 768]) {
   });
 }
 
+for (const width of [320, 390]) {
+  test(`title pickaxe does not cover its label at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: width === 320 ? 700 : 844 });
+    await page.goto('.');
+    const spacing = await page.evaluate(() => {
+      const icon = document.querySelector('.intro-cta i')!.getBoundingClientRect();
+      const label = document.querySelector('.intro-cta > span')!.getBoundingClientRect();
+      return { gap: label.left - icon.right, labelCenter: (label.left + label.right) / 2, viewportCenter: innerWidth / 2 };
+    });
+    expect(spacing.gap).toBeGreaterThanOrEqual(8);
+    expect(Math.abs(spacing.labelCenter - spacing.viewportCenter)).toBeLessThanOrEqual(1);
+  });
+}
+
 test('production PWA completes a seven-round expedition offline', async ({ page, context }) => {
   test.setTimeout(60000);
   await page.goto('.');

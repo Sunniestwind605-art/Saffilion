@@ -221,8 +221,8 @@ button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 .buried-gem{position:absolute;z-index:3;width:13px;height:16px;background:#ffe27a;clip-path:polygon(50% 0,100% 34%,80% 100%,20% 100%,0 34%);filter:drop-shadow(3px 3px 0 #2a1d33)}.gem-a{left:10%;top:10%}.gem-b{right:18%;top:28%;background:#ef8fa8}.gem-c{left:30%;top:50%;background:#a366d6}.gem-d{right:35%;top:69%;background:#5fd0c8}.gem-e{left:72%;top:85%;background:#ffe69a}
 .intro-bottom{position:absolute;z-index:8;left:0;right:0;top:84%;bottom:0;padding:8px 15px max(7px,env(safe-area-inset-bottom));background:#1b1426;text-align:center}
 .intro-chips{display:flex;justify-content:center;gap:5px}.intro-chips span{padding:5px 7px;border:2px solid #5a3a7c;background:#241a35;color:#ffe9d0;box-shadow:2px 2px 0 #100b18;font-size:clamp(.38rem,1.8vw,.48rem);text-transform:uppercase;white-space:nowrap}
-.intro .intro-cta{display:flex;width:min(100%,318px);min-height:51px;margin:8px auto 5px;align-items:center;justify-content:center;gap:12px;font-size:.86rem;letter-spacing:.08em}
-.intro-cta i{position:relative;width:5px;height:29px;background:#5b3a2c;border:1px solid #2a1d33;transform:rotate(38deg)}.intro-cta i:before{content:"";position:absolute;left:-7px;top:-4px;width:18px;height:9px;border:3px solid #2a1d33;background:#d4d0c4}
+.intro .intro-cta{position:relative;display:grid;width:min(100%,318px);min-height:51px;margin:8px auto 5px;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;padding:8px 0;font-size:.86rem;letter-spacing:.08em}
+.intro-cta>span{grid-column:2;white-space:nowrap}.intro-cta i{position:relative;grid-column:1;grid-row:1;justify-self:center;width:5px;height:29px;background:#5b3a2c;border:1px solid #2a1d33;transform:rotate(38deg)}.intro-cta i:before{content:"";position:absolute;left:-7px;top:-4px;width:18px;height:9px;border:3px solid #2a1d33;background:#d4d0c4}
 .intro-bottom p{margin:0;color:#ef8fa8;font-size:clamp(.37rem,1.8vw,.48rem);letter-spacing:.04em}
 
 /* Gameplay and preview share the same high-contrast cream/plum frame language. */
