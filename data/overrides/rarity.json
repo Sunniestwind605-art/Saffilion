@@ -541,6 +541,14 @@
     "wikidata:Q1848": {
       "tier": "Stardust",
       "source": "provisional"
+    },
+    "saffilion:country:monaco": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "saffilion:country:vatican-city": {
+      "tier": "Stardust",
+      "source": "provisional"
     }
   },
   "geo-05": {
@@ -851,6 +859,78 @@
     "saffilion:country:vatican-city": {
       "tier": "Stardust",
       "source": "curated"
+    },
+    "saffilion:country:botswana": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "saffilion:country:lesotho": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "saffilion:country:chad": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "saffilion:country:belarus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "saffilion:country:burundi": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "saffilion:country:slovakia": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "saffilion:country:andorra": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "saffilion:country:luxembourg": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "wikidata:Q813": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "wikidata:Q863": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "wikidata:Q874": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "wikidata:Q1032": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "wikidata:Q237": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "wikidata:Q217": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "wikidata:Q221": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "wikidata:Q227": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "wikidata:Q265": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "wikidata:Q399": {
+      "tier": "Quartz",
+      "source": "provisional"
     }
   },
   "geo-08": {
@@ -2657,6 +2737,114 @@
       "source": "provisional"
     },
     "pubchem:element:118": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "pubchem:element:1": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:2": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:6": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:7": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:8": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:11": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:12": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:14": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:17": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:19": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:20": {
+      "tier": "Copper",
+      "source": "provisional"
+    },
+    "pubchem:element:26": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "pubchem:element:27": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "pubchem:element:29": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "pubchem:element:30": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "pubchem:element:42": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "pubchem:element:47": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "pubchem:element:51": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:52": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:54": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:72": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:74": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:75": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:79": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "pubchem:element:83": {
+      "tier": "Amethyst",
+      "source": "provisional"
+    },
+    "pubchem:element:109": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "pubchem:element:116": {
       "tier": "Stardust",
       "source": "provisional"
     }
@@ -50821,6 +51009,22 @@
     "geonames:13665309": {
       "tier": "Stardust",
       "source": "provisional"
+    },
+    "geonames:982299": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "geonames:982300": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "geonames:1019884": {
+      "tier": "Stardust",
+      "source": "provisional"
+    },
+    "geonames:1022856": {
+      "tier": "Stardust",
+      "source": "provisional"
     }
   },
   "sa-03": {
@@ -51465,6 +51669,382 @@
     "saffilion:answer:sa-08:namahadi-peak": {
       "tier": "Stardust",
       "source": "curated"
+    }
+  },
+  "science-dwarf-planets": {
+    "saffilion:dwarf-planet:ceres": {
+      "tier": "Pebble",
+      "source": "provisional"
+    },
+    "saffilion:dwarf-planet:pluto": {
+      "tier": "Pebble",
+      "source": "provisional"
+    },
+    "saffilion:dwarf-planet:haumea": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "saffilion:dwarf-planet:makemake": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    },
+    "saffilion:dwarf-planet:eris": {
+      "tier": "Sapphire",
+      "source": "provisional"
+    }
+  },
+  "science-constellations": {
+    "iau:constellation:andromeda": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:antlia": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:apus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:aquarius": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:aquila": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:ara": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:aries": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:auriga": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:bootes": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:caelum": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:camelopardalis": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:cancer": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:canes-venatici": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:canis-major": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:canis-minor": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:capricornus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:carina": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:cassiopeia": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:centaurus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:cepheus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:cetus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:chamaeleon": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:circinus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:columba": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:coma-berenices": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:corona-australis": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:corona-borealis": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:corvus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:crater": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:crux": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:cygnus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:delphinus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:dorado": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:draco": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:equuleus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:eridanus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:fornax": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:gemini": {
+      "tier": "Pebble",
+      "source": "provisional"
+    },
+    "iau:constellation:grus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:hercules": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:horologium": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:hydra": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:hydrus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:indus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:lacerta": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:leo": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:leo-minor": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:lepus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:libra": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:lupus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:lynx": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:lyra": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:mensa": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:microscopium": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:monoceros": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:musca": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:norma": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:octans": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:ophiuchus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:orion": {
+      "tier": "Pebble",
+      "source": "provisional"
+    },
+    "iau:constellation:pavo": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:pegasus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:perseus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:phoenix": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:pictor": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:pisces": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:piscis-austrinus": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:puppis": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:pyxis": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:reticulum": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:sagitta": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:sagittarius": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:scorpius": {
+      "tier": "Pebble",
+      "source": "provisional"
+    },
+    "iau:constellation:sculptor": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:scutum": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:serpens": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:sextans": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:taurus": {
+      "tier": "Pebble",
+      "source": "provisional"
+    },
+    "iau:constellation:telescopium": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:triangulum": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:triangulum-australe": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:tucana": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:ursa-major": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:ursa-minor": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:vela": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:virgo": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:volans": {
+      "tier": "Quartz",
+      "source": "provisional"
+    },
+    "iau:constellation:vulpecula": {
+      "tier": "Quartz",
+      "source": "provisional"
     }
   }
 }

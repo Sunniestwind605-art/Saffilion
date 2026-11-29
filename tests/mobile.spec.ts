@@ -270,7 +270,7 @@ test('production PWA completes a seven-round expedition offline', async ({ page,
   });
   expect(offlineBank.count).toBeGreaterThan(10);
   expect(offlineBank.allLoaded).toBe(true);
-  expect(offlineBank.playableQuestions).toBeGreaterThanOrEqual(300);
+  expect(offlineBank.playableQuestions).toBeGreaterThanOrEqual(100);
   for (const [index, answer] of ['Jupitr','South Africa','Brazil','Brazil','London','Japan','Spain'].entries()) {
     await page.getByLabel('Your answer').fill(answer);
     await page.getByRole('button', { name: 'Dig!' }).click();

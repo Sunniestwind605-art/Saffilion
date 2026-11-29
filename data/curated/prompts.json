@@ -24,7 +24,13 @@
           "value": "Africa"
         }
       ]
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-02",
@@ -51,7 +57,13 @@
           "value": "South America"
         }
       ]
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-03",
@@ -78,7 +90,13 @@
           "value": "B"
         }
       ]
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-04",
@@ -100,7 +118,13 @@
           "value": "Europe"
         }
       ]
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-05",
@@ -114,7 +138,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "geo-05"
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-06",
@@ -128,21 +158,47 @@
       "op": "includes",
       "property": "promptIds",
       "value": "geo-06"
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-07",
-    "text": "Name a landlocked country.",
+    "text": "Name a landlocked sovereign country.",
     "category": "Geography",
     "difficulty": "medium",
     "mode": "specialist",
     "coverage": "finite-set",
     "target": null,
     "where": {
-      "op": "includes",
-      "property": "promptIds",
-      "value": "geo-07"
-    }
+      "all": [
+        {
+          "op": "type",
+          "value": "country"
+        },
+        {
+          "op": "eq",
+          "property": "sovereign",
+          "value": true
+        },
+        {
+          "op": "eq",
+          "property": "landlocked",
+          "value": true
+        }
+      ]
+    },
+    "finiteSetId": "landlocked-countries",
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-08",
@@ -156,7 +212,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "geo-08"
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-09",
@@ -170,7 +232,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "geo-09"
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "geo-10",
@@ -184,7 +252,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "geo-10"
-    }
+    },
+    "semanticFamily": "geography-country",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-01",
@@ -198,7 +272,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-01"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-02",
@@ -212,7 +292,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-02"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-03",
@@ -226,7 +312,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-03"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-04",
@@ -240,7 +332,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-04"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-05",
@@ -254,7 +352,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-05"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-06",
@@ -268,7 +372,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-06"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-07",
@@ -282,7 +392,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-07"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-08",
@@ -296,7 +412,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-08"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-09",
@@ -310,7 +432,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-09"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "nature-10",
@@ -324,7 +452,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "nature-10"
-    }
+    },
+    "semanticFamily": "science-taxonomy",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-01",
@@ -338,7 +472,14 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-01"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8,
+    "finiteSetId": "planets"
   },
   {
     "id": "science-02",
@@ -352,7 +493,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-02"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-03",
@@ -366,7 +513,14 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-03"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8,
+    "finiteSetId": "chemical-elements"
   },
   {
     "id": "science-04",
@@ -380,7 +534,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-04"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-05",
@@ -394,7 +554,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-05"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-06",
@@ -408,7 +574,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-06"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-07",
@@ -422,7 +594,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-07"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-08",
@@ -436,7 +614,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-08"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-09",
@@ -450,7 +634,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-09"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "science-10",
@@ -464,7 +654,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "science-10"
-    }
+    },
+    "semanticFamily": "science-space",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-01",
@@ -478,7 +674,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-01"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-02",
@@ -492,7 +694,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-02"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-03",
@@ -506,7 +714,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-03"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-04",
@@ -520,7 +734,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-04"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-05",
@@ -534,7 +754,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-05"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-06",
@@ -548,7 +774,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-06"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-07",
@@ -562,7 +794,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-07"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "food-08",
@@ -576,7 +814,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "food-08"
-    }
+    },
+    "semanticFamily": "food-type",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-01",
@@ -590,7 +834,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-01"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-02",
@@ -604,7 +854,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-02"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-03",
@@ -618,7 +874,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-03"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-04",
@@ -632,7 +894,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-04"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-05",
@@ -646,7 +914,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-05"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-06",
@@ -660,7 +934,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-06"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-07",
@@ -674,7 +954,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-07"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "music-08",
@@ -688,7 +974,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "music-08"
-    }
+    },
+    "semanticFamily": "music-instrument",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-01",
@@ -702,7 +994,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-01"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-02",
@@ -716,7 +1014,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-02"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-03",
@@ -730,7 +1034,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-03"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-04",
@@ -744,7 +1054,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-04"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-05",
@@ -758,7 +1074,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-05"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-06",
@@ -772,7 +1094,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-06"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-07",
@@ -786,7 +1114,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-07"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "screen-08",
@@ -800,7 +1134,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "screen-08"
-    }
+    },
+    "semanticFamily": "film-title",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-01",
@@ -814,7 +1154,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-01"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-02",
@@ -828,7 +1174,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-02"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-03",
@@ -842,7 +1194,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-03"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-04",
@@ -856,7 +1214,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-04"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-05",
@@ -870,7 +1234,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-05"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-06",
@@ -884,7 +1254,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-06"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-07",
@@ -898,7 +1274,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-07"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "games-08",
@@ -912,7 +1294,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "games-08"
-    }
+    },
+    "semanticFamily": "games-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-01",
@@ -926,7 +1314,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-01"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-02",
@@ -940,7 +1334,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-02"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-03",
@@ -954,7 +1354,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-03"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-04",
@@ -968,7 +1374,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-04"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-05",
@@ -982,7 +1394,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-05"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-06",
@@ -996,7 +1414,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-06"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-07",
@@ -1010,7 +1434,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-07"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "history-08",
@@ -1024,7 +1454,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "history-08"
-    }
+    },
+    "semanticFamily": "history-culture",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-01",
@@ -1038,7 +1474,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-01"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-02",
@@ -1052,7 +1494,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-02"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-03",
@@ -1066,7 +1514,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-03"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-04",
@@ -1080,7 +1534,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-04"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-05",
@@ -1094,7 +1554,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-05"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-06",
@@ -1108,7 +1574,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-06"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-07",
@@ -1122,7 +1594,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-07"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sport-08",
@@ -1136,7 +1614,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sport-08"
-    }
+    },
+    "semanticFamily": "sports-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-01",
@@ -1150,7 +1634,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-01"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-02",
@@ -1164,7 +1654,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-02"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-03",
@@ -1178,7 +1674,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-03"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-04",
@@ -1192,7 +1694,14 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-04"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8,
+    "finiteSetId": "sa-official-languages"
   },
   {
     "id": "words-05",
@@ -1206,7 +1715,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-05"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-06",
@@ -1220,7 +1735,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-06"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-07",
@@ -1234,7 +1755,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-07"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "words-08",
@@ -1248,7 +1775,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "words-08"
-    }
+    },
+    "semanticFamily": "books-author",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-01",
@@ -1262,7 +1795,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-01"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-02",
@@ -1276,7 +1815,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-02"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-03",
@@ -1290,7 +1835,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-03"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-04",
@@ -1304,7 +1855,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-04"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-05",
@@ -1318,7 +1875,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-05"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-06",
@@ -1332,7 +1895,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-06"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-07",
@@ -1346,7 +1915,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-07"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "everyday-08",
@@ -1360,7 +1935,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "everyday-08"
-    }
+    },
+    "semanticFamily": "everyday-object",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-01",
@@ -1374,7 +1955,14 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-01"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "finite-specialist",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8,
+    "finiteSetId": "sa-provinces"
   },
   {
     "id": "sa-02",
@@ -1388,7 +1976,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-02"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": true,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-03",
@@ -1402,7 +1996,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-03"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-04",
@@ -1416,7 +2016,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-04"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-05",
@@ -1430,7 +2036,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-05"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-06",
@@ -1444,7 +2056,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-06"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-07",
@@ -1458,7 +2076,13 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-07"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   },
   {
     "id": "sa-08",
@@ -1472,6 +2096,58 @@
       "op": "includes",
       "property": "promptIds",
       "value": "sa-08"
-    }
+    },
+    "semanticFamily": "south-africa-knowledge",
+    "questionType": "broad-standard",
+    "southAfricaSpecific": true,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
+  },
+  {
+    "id": "science-dwarf-planets",
+    "text": "Name an officially recognised dwarf planet in our solar system.",
+    "category": "Science & Space",
+    "difficulty": "challenging",
+    "mode": "specialist",
+    "coverage": "finite-set",
+    "target": null,
+    "where": {
+      "op": "type",
+      "value": "dwarf-planet"
+    },
+    "semanticFamily": "science-space",
+    "questionType": "finite-specialist",
+    "finiteSetId": "dwarf-planets",
+    "sourceIds": [
+      "nasa:dwarf-planets"
+    ],
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
+  },
+  {
+    "id": "science-constellations",
+    "text": "Name an IAU constellation.",
+    "category": "Science & Space",
+    "difficulty": "medium",
+    "mode": "specialist",
+    "coverage": "finite-set",
+    "target": null,
+    "where": {
+      "op": "type",
+      "value": "constellation"
+    },
+    "semanticFamily": "science-space",
+    "questionType": "finite-specialist",
+    "finiteSetId": "iau-constellations",
+    "sourceIds": [
+      "iau:constellations"
+    ],
+    "southAfricaSpecific": false,
+    "orthographic": false,
+    "populatedPlaceQuestion": false,
+    "playabilityScore": 0.8
   }
 ]

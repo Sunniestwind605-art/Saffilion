@@ -1,0 +1,567 @@
+{
+  "generatedAt": "2026-11-28T22:03:38.881Z",
+  "concepts": 28,
+  "categories": 8,
+  "report": [
+    {
+      "question": "Name a major ocean or sea.",
+      "category": "Geography",
+      "semanticFamily": "geography-water",
+      "source": "GeoNames/Wikidata semantic classes",
+      "canonicalAnswerCount": 26,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a famous desert.",
+      "category": "Geography",
+      "semanticFamily": "geography-landform",
+      "source": "GeoNames/Wikidata desert classification",
+      "canonicalAnswerCount": 24,
+      "aliases": 1,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a bird that cannot fly.",
+      "category": "Animals & Nature",
+      "semanticFamily": "science-taxonomy",
+      "source": "Catalogue of Life/GBIF taxonomy",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a mammal that lays eggs.",
+      "category": "Animals & Nature",
+      "semanticFamily": "science-taxonomy",
+      "source": "Catalogue of Life mammal taxonomy",
+      "canonicalAnswerCount": 13,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "hard",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a type of big cat.",
+      "category": "Animals & Nature",
+      "semanticFamily": "science-taxonomy",
+      "source": "Catalogue of Life Felidae taxonomy",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a pollinating animal.",
+      "category": "Animals & Nature",
+      "semanticFamily": "ecology-role",
+      "source": "GBIF species data plus reviewed ecology sources",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name an animal with a shell.",
+      "category": "Animals & Nature",
+      "semanticFamily": "animal-trait",
+      "source": "GBIF/Wikidata morphological classification",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a nocturnal animal.",
+      "category": "Animals & Nature",
+      "semanticFamily": "animal-behaviour",
+      "source": "Wikidata nocturnality statements",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a species of bear.",
+      "category": "Animals & Nature",
+      "semanticFamily": "science-taxonomy",
+      "source": "Catalogue of Life Ursidae taxonomy",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a flower commonly grown in gardens.",
+      "category": "Animals & Nature",
+      "semanticFamily": "plant-horticulture",
+      "source": "World Flora Online plus editorial review",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "broad",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a renewable energy source.",
+      "category": "Science & Space",
+      "semanticFamily": "science-energy",
+      "source": "International Energy Agency terminology",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a type of cloud.",
+      "category": "Science & Space",
+      "semanticFamily": "science-weather",
+      "source": "World Meteorological Organization cloud atlas",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a unit used to measure length.",
+      "category": "Science & Space",
+      "semanticFamily": "science-measurement",
+      "source": "BIPM SI Brochure",
+      "canonicalAnswerCount": 21,
+      "aliases": 10,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a bone in the human body.",
+      "category": "Science & Space",
+      "semanticFamily": "science-anatomy",
+      "source": "Foundational Model of Anatomy",
+      "canonicalAnswerCount": 21,
+      "aliases": 1,
+      "finiteOrBroad": "broad",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a branch of science.",
+      "category": "Science & Space",
+      "semanticFamily": "science-discipline",
+      "source": "Wikidata field-of-study taxonomy",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a layer of Earth.",
+      "category": "Science & Space",
+      "semanticFamily": "science-earth",
+      "source": "USGS Earth structure resources",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a simple machine.",
+      "category": "Science & Space",
+      "semanticFamily": "science-mechanics",
+      "source": "OpenStax simple-machine classification",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a type of musical ensemble.",
+      "category": "Music",
+      "semanticFamily": "music-ensemble",
+      "source": "MusicBrainz/Wikidata ensemble types",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a musical tempo marking.",
+      "category": "Music",
+      "semanticFamily": "music-notation",
+      "source": "Music Ontology plus editorial review",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a part of a song structure.",
+      "category": "Music",
+      "semanticFamily": "music-structure",
+      "source": "Music Ontology plus editorial review",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a job found on a film set.",
+      "category": "Film & TV",
+      "semanticFamily": "film-occupation",
+      "source": "Wikidata film-crew occupation classes",
+      "canonicalAnswerCount": 21,
+      "aliases": 1,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name an animation technique.",
+      "category": "Film & TV",
+      "semanticFamily": "film-animation",
+      "source": "Wikidata animation-technique classes",
+      "canonicalAnswerCount": 21,
+      "aliases": 1,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a historical writing material.",
+      "category": "History",
+      "semanticFamily": "history-material",
+      "source": "Getty AAT/Wikidata material classes",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a kind of historical fortification.",
+      "category": "History",
+      "semanticFamily": "history-architecture",
+      "source": "Getty AAT/Wikidata fortification classes",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a source historians use.",
+      "category": "History",
+      "semanticFamily": "history-evidence",
+      "source": "Library of Congress source-type vocabularies",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "rejected-for-General",
+      "reason": "Useful concept, but current ontology or wording is too subjective for automatic expansion; retained only as an editorially curated prompt."
+    },
+    {
+      "question": "Name a punctuation mark.",
+      "category": "Words & Books",
+      "semanticFamily": "language-writing",
+      "source": "Unicode punctuation properties",
+      "canonicalAnswerCount": 21,
+      "aliases": 1,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a writing system.",
+      "category": "Words & Books",
+      "semanticFamily": "language-writing",
+      "source": "Unicode Script property registry",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    },
+    {
+      "question": "Name a room commonly found in a home.",
+      "category": "Everyday Life",
+      "semanticFamily": "everyday-home",
+      "source": "WordNet room synsets",
+      "canonicalAnswerCount": 21,
+      "aliases": 0,
+      "finiteOrBroad": "curated",
+      "difficulty": "medium",
+      "raritySpread": [
+        "Pebble",
+        "Copper",
+        "Quartz",
+        "Sapphire",
+        "Amethyst",
+        "Stardust"
+      ],
+      "status": "accepted",
+      "reason": "Objective enough for the reviewed launch bank; retained with must-accept testing and a future source-import upgrade noted."
+    }
+  ]
+}

@@ -28,6 +28,27 @@ describe('question database integrity', () => {
     expect(questions.find(q => q.id === 'sa-01')!.answers).toHaveLength(9);
     expect(questions.find(q => q.id === 'sport-02')!.answers).toHaveLength(4);
     expect(questions.find(q => q.id === 'words-04')!.answers).toHaveLength(12);
+    expect(questions.find(q => q.id === 'science-dwarf-planets')!.answers).toHaveLength(5);
+    expect(questions.find(q => q.id === 'science-constellations')!.answers).toHaveLength(88);
+  });
+  it('keeps the landlocked sovereign-country fixture complete', () => {
+    const answers = questions.find(q => q.id === 'geo-07')!.answers.map(answer => answer.canonical);
+    expect(answers).toHaveLength(44);
+    expect(answers).toEqual(expect.arrayContaining(['Lesotho', 'Botswana', 'Niger', 'Uzbekistan', 'Switzerland']));
+    expect(answers).not.toEqual(expect.arrayContaining(['South Africa', 'Japan']));
+  });
+  it('supports official-language and province aliases', () => {
+    const languages = questions.find(q => q.id === 'words-04')!;
+    const provinces = questions.find(q => q.id === 'sa-01')!;
+    expect(languages.answers.find(answer => answer.canonical === 'South African Sign Language')?.aliases).toContain('SASL');
+    expect(provinces.answers.find(answer => answer.canonical === 'KwaZulu-Natal')?.aliases).toContain('KZN');
+  });
+  it('keeps same-name places as separate stable entities', () => {
+    for (const name of ['London', 'Berlin', 'Amsterdam']) {
+      const matches = entities.filter(entity => entity.name === name);
+      expect(matches.some(entity => entity.types.includes('capital') && !entity.types.includes('populated-place'))).toBe(true);
+      expect(matches.some(entity => entity.types.includes('populated-place') && entity.props.country === 'South Africa' && !entity.types.includes('capital'))).toBe(true);
+    }
   });
   it('selects shared entities through typed predicates', () => {
     const africa = promptDefinitions.find(prompt => prompt.id === 'geo-01')!;

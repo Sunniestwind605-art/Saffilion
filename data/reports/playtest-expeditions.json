@@ -1,0 +1,1439 @@
+[
+  {
+    "seed": 1,
+    "categories": [
+      "Sports",
+      "South Africa",
+      "Everyday Life",
+      "Geography",
+      "Animals & Nature",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "sports-knowledge",
+      "geography-place",
+      "everyday-object",
+      "geography-country",
+      "science-taxonomy",
+      "science-space",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      4,
+      3586,
+      21,
+      24,
+      21,
+      5,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "sport-02",
+        "prompt": "Name an Olympic swimming stroke.",
+        "category": "Sports"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-eastern-cape",
+        "prompt": "Name a city, town, or populated place in Eastern Cape.",
+        "category": "South Africa"
+      },
+      {
+        "id": "everyday-04",
+        "prompt": "Name a type of footwear.",
+        "category": "Everyday Life"
+      },
+      {
+        "id": "geo-10",
+        "prompt": "Name a famous desert.",
+        "category": "Geography"
+      },
+      {
+        "id": "nature-06",
+        "prompt": "Name a pollinating animal.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "science-dwarf-planets",
+        "prompt": "Name an officially recognised dwarf planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 2,
+    "categories": [
+      "South Africa",
+      "Video Games",
+      "Geography",
+      "Music",
+      "History",
+      "Animals & Nature"
+    ],
+    "semanticFamilies": [
+      "south-africa-knowledge",
+      "games-knowledge",
+      "geography-country",
+      "music-instrument",
+      "history-culture",
+      "science-taxonomy",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      9,
+      6,
+      54,
+      21,
+      27,
+      13,
+      13
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "sa-01",
+        "prompt": "Name a province of South Africa.",
+        "category": "South Africa"
+      },
+      {
+        "id": "games-02",
+        "prompt": "Name a chess piece.",
+        "category": "Video Games"
+      },
+      {
+        "id": "geo-01",
+        "prompt": "Name a country in Africa.",
+        "category": "Geography"
+      },
+      {
+        "id": "music-02",
+        "prompt": "Name a brass instrument.",
+        "category": "Music"
+      },
+      {
+        "id": "history-01",
+        "prompt": "Name an ancient civilisation.",
+        "category": "History"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-south-america",
+        "prompt": "Name a national capital in South America.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 3,
+    "categories": [
+      "South Africa",
+      "Geography",
+      "Everyday Life",
+      "Music",
+      "Video Games",
+      "Animals & Nature",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "geography-place",
+      "geography-country",
+      "everyday-object",
+      "music-instrument",
+      "games-knowledge",
+      "science-taxonomy",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      465,
+      49,
+      21,
+      21,
+      21,
+      13,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:sa-place-province:province-gauteng",
+        "prompt": "Name a city, town, or populated place in Gauteng.",
+        "category": "South Africa"
+      },
+      {
+        "id": "gen:v1:country-continent:continent-asia",
+        "prompt": "Name a sovereign country in Asia.",
+        "category": "Geography"
+      },
+      {
+        "id": "everyday-04",
+        "prompt": "Name a type of footwear.",
+        "category": "Everyday Life"
+      },
+      {
+        "id": "music-03",
+        "prompt": "Name a percussion instrument.",
+        "category": "Music"
+      },
+      {
+        "id": "games-01",
+        "prompt": "Name a video game genre.",
+        "category": "Video Games"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 4,
+    "categories": [
+      "Science & Space",
+      "South Africa",
+      "Words & Books",
+      "Geography",
+      "Music",
+      "Animals & Nature"
+    ],
+    "semanticFamilies": [
+      "science-space",
+      "geography-place",
+      "books-author",
+      "geography-country",
+      "music-instrument",
+      "science-taxonomy",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      8,
+      1359,
+      21,
+      17,
+      21,
+      13,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-limpopo",
+        "prompt": "Name a city, town, or populated place in Limpopo.",
+        "category": "South Africa"
+      },
+      {
+        "id": "words-06",
+        "prompt": "Name a type of poem.",
+        "category": "Words & Books"
+      },
+      {
+        "id": "geo-03",
+        "prompt": "Name a country whose name starts with B.",
+        "category": "Geography"
+      },
+      {
+        "id": "music-06",
+        "prompt": "Name a string instrument played with a bow.",
+        "category": "Music"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 5,
+    "categories": [
+      "Geography",
+      "South Africa",
+      "Science & Space",
+      "Sports",
+      "Animals & Nature"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "geography-place",
+      "science-space",
+      "south-africa-knowledge",
+      "sports-knowledge",
+      "geography-capital",
+      "science-taxonomy"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      12,
+      1024,
+      21,
+      27,
+      21,
+      12,
+      13
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-north-west",
+        "prompt": "Name a city, town, or populated place in North West.",
+        "category": "South Africa"
+      },
+      {
+        "id": "science-10",
+        "prompt": "Name a simple machine.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "sa-04",
+        "prompt": "Name a South African food or dish.",
+        "category": "South Africa"
+      },
+      {
+        "id": "sport-04",
+        "prompt": "Name a winter sport.",
+        "category": "Sports"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      }
+    ]
+  },
+  {
+    "seed": 6,
+    "categories": [
+      "South Africa",
+      "Science & Space",
+      "Music",
+      "Animals & Nature",
+      "Geography"
+    ],
+    "semanticFamilies": [
+      "geography-place",
+      "science-space",
+      "music-instrument",
+      "science-taxonomy",
+      "geography-country",
+      "science-chemistry",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      3586,
+      8,
+      27,
+      21,
+      44,
+      28,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:sa-place-province:province-eastern-cape",
+        "prompt": "Name a city, town, or populated place in Eastern Cape.",
+        "category": "South Africa"
+      },
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "music-01",
+        "prompt": "Name a musical instrument.",
+        "category": "Music"
+      },
+      {
+        "id": "nature-09",
+        "prompt": "Name a species of bear.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "geo-07",
+        "prompt": "Name a landlocked sovereign country.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 7,
+    "categories": [
+      "South Africa",
+      "Geography",
+      "History",
+      "Sports",
+      "Food & Drink",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "geography-place",
+      "geography-country",
+      "history-culture",
+      "sports-knowledge",
+      "food-type",
+      "science-space",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      1359,
+      49,
+      21,
+      25,
+      21,
+      5,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:sa-place-province:province-limpopo",
+        "prompt": "Name a city, town, or populated place in Limpopo.",
+        "category": "South Africa"
+      },
+      {
+        "id": "gen:v1:country-continent:continent-asia",
+        "prompt": "Name a sovereign country in Asia.",
+        "category": "Geography"
+      },
+      {
+        "id": "history-04",
+        "prompt": "Name a famous explorer.",
+        "category": "History"
+      },
+      {
+        "id": "sport-08",
+        "prompt": "Name a martial art.",
+        "category": "Sports"
+      },
+      {
+        "id": "food-07",
+        "prompt": "Name a common baking ingredient.",
+        "category": "Food & Drink"
+      },
+      {
+        "id": "science-dwarf-planets",
+        "prompt": "Name an officially recognised dwarf planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 8,
+    "categories": [
+      "Geography",
+      "South Africa",
+      "Film & TV",
+      "Video Games",
+      "History",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "geography-place",
+      "film-title",
+      "games-knowledge",
+      "history-culture",
+      "science-space",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      12,
+      1024,
+      21,
+      21,
+      21,
+      5,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-north-west",
+        "prompt": "Name a city, town, or populated place in North West.",
+        "category": "South Africa"
+      },
+      {
+        "id": "screen-07",
+        "prompt": "Name a movie award.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "games-08",
+        "prompt": "Name a type of puzzle.",
+        "category": "Video Games"
+      },
+      {
+        "id": "history-08",
+        "prompt": "Name a source historians use.",
+        "category": "History"
+      },
+      {
+        "id": "science-dwarf-planets",
+        "prompt": "Name an officially recognised dwarf planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 9,
+    "categories": [
+      "Geography",
+      "South Africa",
+      "History",
+      "Food & Drink",
+      "Video Games",
+      "Science & Space",
+      "Animals & Nature"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "geography-place",
+      "history-culture",
+      "food-type",
+      "games-knowledge",
+      "science-chemistry",
+      "science-taxonomy"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      12,
+      1024,
+      21,
+      27,
+      21,
+      28,
+      13
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-north-west",
+        "prompt": "Name a city, town, or populated place in North West.",
+        "category": "South Africa"
+      },
+      {
+        "id": "history-06",
+        "prompt": "Name a job people did in medieval towns.",
+        "category": "History"
+      },
+      {
+        "id": "food-01",
+        "prompt": "Name a fruit that grows on a tree.",
+        "category": "Food & Drink"
+      },
+      {
+        "id": "games-03",
+        "prompt": "Name something commonly collected in a video game.",
+        "category": "Video Games"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      }
+    ]
+  },
+  {
+    "seed": 10,
+    "categories": [
+      "South Africa",
+      "Science & Space",
+      "Animals & Nature",
+      "Video Games",
+      "Words & Books",
+      "Geography"
+    ],
+    "semanticFamilies": [
+      "geography-place",
+      "science-space",
+      "science-taxonomy",
+      "games-knowledge",
+      "books-author",
+      "geography-capital",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      1223,
+      8,
+      21,
+      16,
+      21,
+      12,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:sa-place-province:province-kwazulu-natal",
+        "prompt": "Name a city, town, or populated place in KwaZulu-Natal.",
+        "category": "South Africa"
+      },
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "nature-04",
+        "prompt": "Name a type of big cat.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "games-05",
+        "prompt": "Name a playing card rank.",
+        "category": "Video Games"
+      },
+      {
+        "id": "words-03",
+        "prompt": "Name a part of a book.",
+        "category": "Words & Books"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 11,
+    "categories": [
+      "South Africa",
+      "Geography",
+      "Sports",
+      "Film & TV",
+      "History",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "geography-place",
+      "geography-country",
+      "sports-knowledge",
+      "film-title",
+      "history-culture",
+      "geography-capital",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      3586,
+      12,
+      21,
+      21,
+      21,
+      13,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:sa-place-province:province-eastern-cape",
+        "prompt": "Name a city, town, or populated place in Eastern Cape.",
+        "category": "South Africa"
+      },
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "sport-03",
+        "prompt": "Name a track and field event.",
+        "category": "Sports"
+      },
+      {
+        "id": "screen-08",
+        "prompt": "Name something shown in film credits.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "history-03",
+        "prompt": "Name an invention that changed transport.",
+        "category": "History"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-south-america",
+        "prompt": "Name a national capital in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 12,
+    "categories": [
+      "Science & Space",
+      "Sports",
+      "Animals & Nature",
+      "Film & TV",
+      "Geography"
+    ],
+    "semanticFamilies": [
+      "science-space",
+      "sports-knowledge",
+      "science-chemistry",
+      "science-taxonomy",
+      "film-title",
+      "geography-country",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      8,
+      4,
+      30,
+      21,
+      21,
+      12,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "sport-02",
+        "prompt": "Name an Olympic swimming stroke.",
+        "category": "Sports"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-30--start-1",
+        "prompt": "Name a chemical element with atomic number from 1 to 30.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "nature-02",
+        "prompt": "Name a bird that cannot fly.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "screen-07",
+        "prompt": "Name a movie award.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "gen:v1:country-continent:continent-oceania",
+        "prompt": "Name a sovereign country in Oceania.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "categories": [
+      "Geography",
+      "Video Games",
+      "Film & TV",
+      "History",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "games-knowledge",
+      "film-title",
+      "history-culture",
+      "science-space",
+      "science-chemistry",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      49,
+      6,
+      21,
+      27,
+      21,
+      28,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:country-continent:continent-asia",
+        "prompt": "Name a sovereign country in Asia.",
+        "category": "Geography"
+      },
+      {
+        "id": "games-02",
+        "prompt": "Name a chess piece.",
+        "category": "Video Games"
+      },
+      {
+        "id": "screen-06",
+        "prompt": "Name a fictional detective.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "history-01",
+        "prompt": "Name an ancient civilisation.",
+        "category": "History"
+      },
+      {
+        "id": "science-08",
+        "prompt": "Name a branch of science.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 14,
+    "categories": [
+      "South Africa",
+      "Science & Space",
+      "Film & TV",
+      "Animals & Nature",
+      "History",
+      "Geography"
+    ],
+    "semanticFamilies": [
+      "geography-place",
+      "science-space",
+      "film-title",
+      "science-taxonomy",
+      "history-culture",
+      "geography-capital",
+      "geography-country"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      1223,
+      8,
+      21,
+      21,
+      21,
+      13,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:sa-place-province:province-kwazulu-natal",
+        "prompt": "Name a city, town, or populated place in KwaZulu-Natal.",
+        "category": "South Africa"
+      },
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "screen-07",
+        "prompt": "Name a movie award.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "nature-09",
+        "prompt": "Name a species of bear.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "history-05",
+        "prompt": "Name a kind of historical fortification.",
+        "category": "History"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-south-america",
+        "prompt": "Name a national capital in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:country-continent:continent-oceania",
+        "prompt": "Name a sovereign country in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 15,
+    "categories": [
+      "Geography",
+      "Science & Space",
+      "Animals & Nature",
+      "Music",
+      "Food & Drink"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "science-space",
+      "science-taxonomy",
+      "music-instrument",
+      "food-type",
+      "geography-capital",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      49,
+      8,
+      21,
+      21,
+      21,
+      12,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "gen:v1:country-continent:continent-asia",
+        "prompt": "Name a sovereign country in Asia.",
+        "category": "Geography"
+      },
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "nature-02",
+        "prompt": "Name a bird that cannot fly.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "music-08",
+        "prompt": "Name a part of a song structure.",
+        "category": "Music"
+      },
+      {
+        "id": "food-06",
+        "prompt": "Name a vegetable that grows underground.",
+        "category": "Food & Drink"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 16,
+    "categories": [
+      "South Africa",
+      "Geography",
+      "History",
+      "Film & TV",
+      "Animals & Nature",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "south-africa-knowledge",
+      "geography-place",
+      "geography-country",
+      "history-culture",
+      "film-title",
+      "science-taxonomy",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      9,
+      465,
+      44,
+      21,
+      21,
+      13,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "sa-01",
+        "prompt": "Name a province of South Africa.",
+        "category": "South Africa"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-gauteng",
+        "prompt": "Name a city, town, or populated place in Gauteng.",
+        "category": "South Africa"
+      },
+      {
+        "id": "geo-07",
+        "prompt": "Name a landlocked sovereign country.",
+        "category": "Geography"
+      },
+      {
+        "id": "history-06",
+        "prompt": "Name a job people did in medieval towns.",
+        "category": "History"
+      },
+      {
+        "id": "screen-07",
+        "prompt": "Name a movie award.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 17,
+    "categories": [
+      "Geography",
+      "South Africa",
+      "History",
+      "Music",
+      "Film & TV",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "geography-place",
+      "history-culture",
+      "music-instrument",
+      "film-title",
+      "science-chemistry",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      12,
+      1359,
+      21,
+      21,
+      21,
+      28,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-limpopo",
+        "prompt": "Name a city, town, or populated place in Limpopo.",
+        "category": "South Africa"
+      },
+      {
+        "id": "history-02",
+        "prompt": "Name a historical writing material.",
+        "category": "History"
+      },
+      {
+        "id": "music-05",
+        "prompt": "Name a musical tempo marking.",
+        "category": "Music"
+      },
+      {
+        "id": "screen-05",
+        "prompt": "Name a character from The Wizard of Oz.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  },
+  {
+    "seed": 18,
+    "categories": [
+      "Geography",
+      "Video Games",
+      "Sports",
+      "Science & Space",
+      "History",
+      "Animals & Nature"
+    ],
+    "semanticFamilies": [
+      "geography-country",
+      "games-knowledge",
+      "sports-knowledge",
+      "science-space",
+      "history-culture",
+      "science-taxonomy",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      12,
+      6,
+      21,
+      21,
+      21,
+      13,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "games-02",
+        "prompt": "Name a chess piece.",
+        "category": "Video Games"
+      },
+      {
+        "id": "sport-06",
+        "prompt": "Name a racket sport.",
+        "category": "Sports"
+      },
+      {
+        "id": "science-10",
+        "prompt": "Name a simple machine.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "history-04",
+        "prompt": "Name a famous explorer.",
+        "category": "History"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 19,
+    "categories": [
+      "Science & Space",
+      "Geography",
+      "Video Games",
+      "Food & Drink",
+      "Music",
+      "Animals & Nature"
+    ],
+    "semanticFamilies": [
+      "science-space",
+      "geography-country",
+      "games-knowledge",
+      "food-type",
+      "music-instrument",
+      "science-taxonomy",
+      "science-chemistry"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      8,
+      12,
+      21,
+      21,
+      21,
+      13,
+      28
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "science-01",
+        "prompt": "Name a planet in our solar system.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "geo-02",
+        "prompt": "Name a country in South America.",
+        "category": "Geography"
+      },
+      {
+        "id": "games-06",
+        "prompt": "Name a tabletop role-playing die.",
+        "category": "Video Games"
+      },
+      {
+        "id": "food-07",
+        "prompt": "Name a common baking ingredient.",
+        "category": "Food & Drink"
+      },
+      {
+        "id": "music-02",
+        "prompt": "Name a brass instrument.",
+        "category": "Music"
+      },
+      {
+        "id": "nature-03",
+        "prompt": "Name a mammal that lays eggs.",
+        "category": "Animals & Nature"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      }
+    ]
+  },
+  {
+    "seed": 20,
+    "categories": [
+      "Video Games",
+      "South Africa",
+      "Film & TV",
+      "Geography",
+      "Food & Drink",
+      "Science & Space"
+    ],
+    "semanticFamilies": [
+      "games-knowledge",
+      "geography-place",
+      "film-title",
+      "geography-country",
+      "food-type",
+      "science-chemistry",
+      "geography-capital"
+    ],
+    "repeatedTemplateFamilies": 0,
+    "answerCounts": [
+      6,
+      465,
+      21,
+      24,
+      21,
+      28,
+      12
+    ],
+    "difficultyDistribution": {
+      "challenging": 2,
+      "easy": 2,
+      "medium": 3
+    },
+    "questions": [
+      {
+        "id": "games-02",
+        "prompt": "Name a chess piece.",
+        "category": "Video Games"
+      },
+      {
+        "id": "gen:v1:sa-place-province:province-gauteng",
+        "prompt": "Name a city, town, or populated place in Gauteng.",
+        "category": "South Africa"
+      },
+      {
+        "id": "screen-06",
+        "prompt": "Name a fictional detective.",
+        "category": "Film & TV"
+      },
+      {
+        "id": "geo-10",
+        "prompt": "Name a famous desert.",
+        "category": "Geography"
+      },
+      {
+        "id": "food-05",
+        "prompt": "Name a hot drink.",
+        "category": "Food & Drink"
+      },
+      {
+        "id": "gen:v1:element-atomic-range:end-118--start-91",
+        "prompt": "Name a chemical element with atomic number from 91 to 118.",
+        "category": "Science & Space"
+      },
+      {
+        "id": "gen:v1:capital-continent:continent-oceania",
+        "prompt": "Name a national capital in Oceania.",
+        "category": "Geography"
+      }
+    ]
+  }
+]

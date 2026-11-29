@@ -20,8 +20,10 @@ describe('question generation utilities', () => {
   });
 
   it('ships generated questions with stable metadata', () => {
-    expect(generatedPrompts.length).toBeGreaterThanOrEqual(198);
-    expect(generatedPrompts.every(prompt => prompt.id.startsWith('gen:v1:') && prompt.answerCount >= 4 && prompt.answerSetHash)).toBe(true);
+    expect(generatedPrompts.length).toBeGreaterThanOrEqual(20);
+    expect(generatedPrompts.every(prompt => prompt.id.startsWith('gen:v1:') && prompt.answerCount >= 4 && prompt.answerSetHash && prompt.semanticFamily && prompt.questionType)).toBe(true);
+    expect(generatedPrompts.filter(prompt => prompt.mode === 'wordplay').length).toBeLessThanOrEqual(7);
+    expect(generatedPrompts.filter(prompt => prompt.templateId?.includes('province-contains'))).toHaveLength(0);
     expect(new Set(generatedPrompts.map(prompt => prompt.id)).size).toBe(generatedPrompts.length);
   });
 });

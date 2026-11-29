@@ -8,7 +8,8 @@ export type CatId = 'pebble' | 'mochi' | 'midnight' | 'nova' | 'marmalade';
 export type Difficulty = 'easy' | 'medium' | 'challenging';
 export type RaritySource = 'model' | 'override';
 export interface Answer { entityId: string; canonical: string; aliases: string[]; tier: Tier; points: number; raritySource: RaritySource }
-export interface Question { id: string; category: string; difficulty: Difficulty; prompt: string; mode: 'standard' | 'specialist'; coverage: 'broad' | 'finite-set' | 'curated'; answers: Answer[]; templateId?: string; difficultyReason?: string; sourceIds: string[]; generationVersion?: string }
+export type QuestionType = 'broad-standard' | 'finite-specialist' | 'wordplay';
+export interface Question { id: string; category: string; difficulty: Difficulty; prompt: string; mode: 'standard' | 'specialist' | 'wordplay'; coverage: 'broad' | 'finite-set' | 'curated'; answers: Answer[]; templateId?: string; semanticFamily?: string; questionType?: QuestionType; orthographic?: boolean; southAfricaSpecific?: boolean; populatedPlaceQuestion?: boolean; playabilityScore?: number; finiteSetId?: string; difficultyReason?: string; sourceIds: string[]; generationVersion?: string }
 export interface RoundResult { questionId: string; prompt: string; answer: string; canonical?: string; entityId?: string; points: number; tier?: Tier; timedOut: boolean; datasetVersion?: string; scoringVersion?: string; questionVersion?: string }
 export type GameMode = 'unlimited' | 'daily' | 'practice';
 export interface Expedition { id: string; date: string; cat: CatId; score: number; depth: number; rounds: RoundResult[]; mode?: GameMode; dailyDate?: string; scheduleVersion?: string; questionIds?: string[]; datasetVersion?: string; scoringVersion?: string; questionVersion?: string; seed?: string; discoveredBiomes?: string[] }

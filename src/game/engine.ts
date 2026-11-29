@@ -90,12 +90,14 @@ export function validateQuestions(questions: Question[]) {
     if (!q.prompt.trim()) errors.push(`${q.id}: empty prompt`);
     const minimumAnswers = q.mode === 'specialist' ? 4 : (finiteMinimums[q.id] ?? 6);
     if (q.answers.length < minimumAnswers) errors.push(`${q.id}: only ${q.answers.length} answers`);
-    const names = new Map<string, number>();
+    const names = new Map<string, { points: number; canonical: string }>();
     for (const a of q.answers) {
       if (!(a.tier in TIERS) || a.points !== TIERS[a.tier]) errors.push(`${q.id}: invalid score for ${a.canonical}`);
       if (a.raritySource !== 'model' && a.raritySource !== 'override') errors.push(`${q.id}: missing rarity metadata for ${a.canonical}`);
       for (const name of [a.canonical, ...a.aliases].map(normalize)) {
-        const prior = names.get(name); if (prior !== undefined) errors.push(`${q.id}: duplicate or conflicting answer ${name}`); names.set(name, a.points);
+        const prior = names.get(name);
+        if (prior !== undefined && normalize(prior.canonical) !== normalize(a.canonical)) errors.push(`${q.id}: duplicate or conflicting answer ${name}`);
+        names.set(name, { points: a.points, canonical: a.canonical });
       }
     }
   }
@@ -167,32 +169,67 @@ function questionOverlap(left: Question, right: Question) {
 
 export function pickQuestions(all: Question[], save: SaveData, category = 'All', options: { seed?: number; includeSpecialist?: boolean } = {}) {
   const categoryPool = category === 'All' ? all : all.filter(question => question.category === category);
+  const generalPool = categoryPool.filter(question => question.mode !== 'wordplay');
   const standardPool = categoryPool.filter(question => question.mode === 'standard');
-  const pool = options.includeSpecialist || standardPool.length < 7 ? categoryPool : standardPool;
+  const pool = category === 'All' ? generalPool : options.includeSpecialist || standardPool.length < 7 ? categoryPool : standardPool;
   const recent = new Set(save.recentQuestions.slice(-28));
   let available = pool.filter(question => !recent.has(question.id));
   if (available.length < 7) available = [...pool];
   const random = options.seed === undefined ? Math.random : mulberry32(options.seed);
   const shuffledPool = shuffledWith(available, random);
   const desired: Question['difficulty'][] = ['easy', 'easy', 'medium', 'medium', 'medium', 'challenging', 'challenging'];
-  const chosen: Question[] = [], categoryUse = new Map<string, number>(), templateUse = new Map<string, number>();
-  for (const difficulty of desired) {
-    const candidates = shuffledPool.filter(question => !chosen.includes(question));
-    if (!candidates.length) break;
-    const ranked = candidates.map(question => {
-      const difficultyPenalty = question.difficulty === difficulty ? 0 : 500;
-      const categoryPenalty = (categoryUse.get(question.category) ?? 0) * (category === 'All' ? 70 : 0);
-      const family = question.templateId ?? question.id.split('-')[0];
-      const templatePenalty = (templateUse.get(family) ?? 0) * 45;
-      const overlapPenalty = chosen.length ? Math.max(...chosen.map(prior => questionOverlap(question, prior))) * 220 : 0;
-      return { question, score: difficultyPenalty + categoryPenalty + templatePenalty + overlapPenalty + random() };
-    }).sort((a, b) => a.score - b.score);
-    const picked = ranked[0].question, family = picked.templateId ?? picked.id.split('-')[0];
-    chosen.push(picked); categoryUse.set(picked.category, (categoryUse.get(picked.category) ?? 0) + 1); templateUse.set(family, (templateUse.get(family) ?? 0) + 1);
-  }
+  type Limits = { exactDifficulty: boolean; maxOverlap: number; uniqueSemantic: boolean; minCategories: number };
+  const profiles: Limits[] = category === 'All' ? [
+    { exactDifficulty: true, maxOverlap: 0.72, uniqueSemantic: true, minCategories: 5 },
+    { exactDifficulty: false, maxOverlap: 0.72, uniqueSemantic: true, minCategories: 5 },
+    { exactDifficulty: false, maxOverlap: 0.86, uniqueSemantic: true, minCategories: 5 },
+    { exactDifficulty: false, maxOverlap: 0.86, uniqueSemantic: false, minCategories: 5 },
+    { exactDifficulty: false, maxOverlap: 1.01, uniqueSemantic: false, minCategories: 4 },
+  ] : [{ exactDifficulty: false, maxOverlap: 1.01, uniqueSemantic: false, minCategories: 1 }];
+  let chosen: Question[] = [], profileIndex = 0;
+  const solve = (limits: Limits) => {
+    const selected: Question[] = [], categoryUse = new Map<string, number>(), templateUse = new Map<string, number>(), semanticUse = new Map<string, number>();
+    const visit = (index: number): boolean => {
+      if (index === desired.length) return new Set(selected.map(question => question.category)).size >= limits.minCategories;
+      const neededCategories = Math.max(0, limits.minCategories - new Set(selected.map(question => question.category)).size);
+      if (desired.length - index < neededCategories) return false;
+      const target = desired[index];
+      const ranked = shuffledPool.filter(question => !selected.includes(question)).map(question => {
+        const family = question.templateId ?? question.id;
+        const overlap = selected.length ? Math.max(...selected.map(prior => questionOverlap(question, prior))) : 0;
+        const valid = (!limits.exactDifficulty || question.difficulty === target)
+          && (category !== 'All' || (categoryUse.get(question.category) ?? 0) < 2)
+          && (category !== 'All' || (templateUse.get(family) ?? 0) < 1)
+          && (!limits.uniqueSemantic || (semanticUse.get(question.semanticFamily ?? question.category) ?? 0) < 1)
+          && (category !== 'All' || selected.filter(item => item.southAfricaSpecific).length + Number(question.southAfricaSpecific) <= 2)
+          && (category !== 'All' || selected.filter(item => item.populatedPlaceQuestion).length + Number(question.populatedPlaceQuestion) <= 1)
+          && (category !== 'All' || selected.filter(item => item.orthographic).length + Number(question.orthographic) <= 1)
+          && overlap <= limits.maxOverlap;
+        const score = (question.difficulty === target ? 0 : 100) + (categoryUse.get(question.category) ?? 0) * 20 + overlap * 80 + (1 - (question.playabilityScore ?? 0.75)) * 30 + random();
+        return { question, family, valid, score };
+      }).filter(item => item.valid).sort((left, right) => left.score - right.score).slice(0, 36);
+      for (const item of ranked) {
+        selected.push(item.question);
+        categoryUse.set(item.question.category, (categoryUse.get(item.question.category) ?? 0) + 1);
+        templateUse.set(item.family, (templateUse.get(item.family) ?? 0) + 1);
+        const semanticFamily = item.question.semanticFamily ?? item.question.category;
+        semanticUse.set(semanticFamily, (semanticUse.get(semanticFamily) ?? 0) + 1);
+        if (visit(index + 1)) return true;
+        selected.pop();
+        categoryUse.set(item.question.category, categoryUse.get(item.question.category)! - 1);
+        templateUse.set(item.family, templateUse.get(item.family)! - 1);
+        semanticUse.set(semanticFamily, semanticUse.get(semanticFamily)! - 1);
+      }
+      return false;
+    };
+    return visit(0) ? selected : [];
+  };
+  for (; profileIndex < profiles.length; profileIndex++) { chosen = solve(profiles[profileIndex]); if (chosen.length === 7) break; }
+  if (chosen.length < 7) chosen = shuffledPool.slice(0, 7);
   const chosenIds = chosen.map(question => question.id);
   const bag = pool.map(question => question.id).filter(id => !chosenIds.includes(id) && !recent.has(id));
-  return { chosen: chosenIds, bag, recent: [...save.recentQuestions, ...chosenIds].slice(-42) };
+  const relaxedConstraints = profileIndex === 0 ? [] : ['difficulty-balance', ...(profileIndex >= 2 ? ['answer-set-overlap'] : []), ...(profileIndex >= 3 ? ['semantic-family-uniqueness'] : []), ...(profileIndex >= 4 ? ['minimum-five-categories'] : [])];
+  return { chosen: chosenIds, bag, recent: [...save.recentQuestions, ...chosenIds].slice(-42), relaxedConstraints };
 }
 
 export function utcDateKey(date = new Date()) { return date.toISOString().slice(0, 10); }

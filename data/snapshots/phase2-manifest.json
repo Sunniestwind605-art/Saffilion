@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T06:54:39.422Z",
+  "generatedAt": "2026-11-28T22:03:35.929Z",
   "sourceVersions": {
     "geonames": {
       "version": "daily dump snapshot",
@@ -92,7 +92,7 @@
     {
       "id": "south-africa-14",
       "url": "data/v2/south-africa-14.json",
-      "entities": 741
+      "entities": 742
     }
   ]
 }

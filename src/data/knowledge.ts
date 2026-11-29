@@ -36,7 +36,7 @@ interface PromptRecord {
   text: string;
   category: string;
   difficulty: 'easy' | 'medium' | 'hard' | 'challenging';
-  mode: 'standard' | 'specialist';
+  mode: 'standard' | 'specialist' | 'wordplay';
   coverage: 'broad' | 'finite-set' | 'curated';
   target: number | null;
   where: EntityPredicate;
@@ -47,6 +47,13 @@ interface PromptRecord {
   generationVersion?: string;
   answerCount?: number;
   answerSetHash?: string;
+  semanticFamily?: string;
+  questionType?: 'broad-standard' | 'finite-specialist' | 'wordplay';
+  orthographic?: boolean;
+  southAfricaSpecific?: boolean;
+  populatedPlaceQuestion?: boolean;
+  playabilityScore?: number;
+  finiteSetId?: string;
 }
 export const entities = rawEntities as unknown as Entity[];
 export const promptDefinitions = [...rawPrompts, ...generatedPrompts] as unknown as PromptRecord[];
@@ -134,6 +141,13 @@ export const questions: Question[] = promptDefinitions.map(prompt => {
     mode: prompt.mode,
     coverage: prompt.coverage,
     templateId: prompt.templateId,
+    semanticFamily: prompt.semanticFamily ?? 'general-knowledge',
+    questionType: prompt.questionType ?? (prompt.mode === 'wordplay' ? 'wordplay' : prompt.coverage === 'finite-set' ? 'finite-specialist' : 'broad-standard'),
+    orthographic: prompt.orthographic ?? prompt.mode === 'wordplay',
+    southAfricaSpecific: prompt.southAfricaSpecific ?? prompt.category === 'South Africa',
+    populatedPlaceQuestion: prompt.populatedPlaceQuestion ?? false,
+    playabilityScore: prompt.playabilityScore ?? 0.75,
+    finiteSetId: prompt.finiteSetId,
     difficultyReason: prompt.difficultyReason,
     sourceIds: prompt.sourceIds ?? ['saffilion:launch-bank'],
     generationVersion: prompt.generationVersion,
@@ -145,6 +159,6 @@ export const questions: Question[] = promptDefinitions.map(prompt => {
   };
 });
 
-export const categoryCounts = new Map([...new Set(questions.map(question => question.category))].map(category => [category, questions.filter(question => question.category === category && question.mode === 'standard').length]));
+export const categoryCounts = new Map([...new Set(questions.map(question => question.category))].map(category => [category, questions.filter(question => question.category === category && (question.mode === 'standard' || question.mode === 'wordplay')).length]));
 export const categories = ['All', ...[...categoryCounts].filter(([, count]) => count >= 7).map(([category]) => category)];
 export const knownEntityIds = (value: string) => exactAliasIndex.get(normalizeEntityName(value)) ?? new Set<string>();

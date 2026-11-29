@@ -61,7 +61,12 @@ describe('game rules', () => {
     expect(first).toHaveLength(7);
     const selected = first!.map(id => questions.find(question => question.id === id)!);
     expect(selected.map(question => question.difficulty).sort()).toEqual(['challenging','challenging','easy','easy','medium','medium','medium']);
-    expect(new Set(selected.map(question => question.category)).size).toBeGreaterThanOrEqual(4);
+    expect(new Set(selected.map(question => question.category)).size).toBeGreaterThanOrEqual(5);
+    expect(Math.max(...[...new Set(selected.map(question => question.category))].map(category => selected.filter(question => question.category === category).length))).toBeLessThanOrEqual(2);
+    expect(new Set(selected.map(question => question.templateId ?? question.id)).size).toBe(7);
+    expect(selected.filter(question => question.southAfricaSpecific).length).toBeLessThanOrEqual(2);
+    expect(selected.filter(question => question.populatedPlaceQuestion).length).toBeLessThanOrEqual(1);
+    expect(selected.filter(question => question.orthographic).length).toBeLessThanOrEqual(1);
     expect(dailyQuestionIds(questions, '2026-11-28', DAILY_SCHEDULE_VERSION + '-other')).toBeNull();
   });
   it('keeps seeded unlimited selection reproducible and avoids recent questions', () => {
@@ -71,6 +76,20 @@ describe('game rules', () => {
     expect(first.chosen).toEqual(second.chosen);
     const save = freshSave(); save.recentQuestions = first.chosen;
     expect(pickQuestions(questions, save, 'All', { seed }).chosen.some(id => first.chosen.includes(id))).toBe(false);
+  });
+  it('keeps twenty deterministic General expeditions genuinely diverse', () => {
+    for (let seed = 1; seed <= 20; seed++) {
+      const result = pickQuestions(questions, freshSave(), 'All', { seed });
+      const selected = result.chosen.map(id => questions.find(question => question.id === id)!);
+      expect(selected, `seed ${seed}`).toHaveLength(7);
+      expect(new Set(selected.map(question => question.category)).size, `seed ${seed} categories`).toBeGreaterThanOrEqual(5);
+      expect(Math.max(...[...new Set(selected.map(question => question.category))].map(category => selected.filter(question => question.category === category).length)), `seed ${seed} category cap`).toBeLessThanOrEqual(2);
+      expect(new Set(selected.map(question => question.templateId ?? question.id)).size, `seed ${seed} templates`).toBe(7);
+      expect(selected.filter(question => question.southAfricaSpecific).length, `seed ${seed} South Africa cap`).toBeLessThanOrEqual(2);
+      expect(selected.filter(question => question.populatedPlaceQuestion).length, `seed ${seed} populated-place cap`).toBeLessThanOrEqual(1);
+      expect(selected.filter(question => question.orthographic).length, `seed ${seed} wordplay cap`).toBeLessThanOrEqual(1);
+      expect(result.relaxedConstraints, `seed ${seed} relaxation`).toEqual([]);
+    }
   });
   it('keeps ranking thresholds stable', () => {
     expect(rankFor(0)).toBe('Curious Kitten');

@@ -16,7 +16,8 @@
       "iso2": "ZA",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -42,7 +43,8 @@
       "iso2": "EG",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -67,7 +69,8 @@
       "iso2": "NG",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -92,7 +95,8 @@
       "iso2": "KE",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -117,7 +121,8 @@
       "iso2": "SD",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -142,7 +147,8 @@
       "iso2": "CD",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -168,7 +174,8 @@
       "iso2": "MA",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -193,7 +200,8 @@
       "iso2": "GH",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -219,11 +227,13 @@
       "iso2": "ET",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q115"
+      "wikidata:Q115",
+      "finite:landlocked-countries:ethiopia"
     ],
     "familiaritySignals": {
       "population": 135472051
@@ -245,7 +255,8 @@
       "iso2": "DZ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -270,7 +281,8 @@
       "iso2": "SN",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -297,7 +309,8 @@
       "iso2": "CI",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -324,11 +337,13 @@
       "iso2": "BF",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q965"
+      "wikidata:Q965",
+      "finite:landlocked-countries:burkina-faso"
     ],
     "familiaritySignals": {
       "population": 24074580
@@ -349,7 +364,8 @@
       "iso2": "TZ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -375,11 +391,13 @@
       "iso2": "UG",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q1036"
+      "wikidata:Q1036",
+      "finite:landlocked-countries:uganda"
     ],
     "familiaritySignals": {
       "population": 51384894
@@ -400,7 +418,8 @@
       "iso2": "CM",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -425,7 +444,8 @@
       "iso2": "AO",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -451,11 +471,13 @@
       "iso2": "ZW",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q954"
+      "wikidata:Q954",
+      "finite:landlocked-countries:zimbabwe"
     ],
     "familiaritySignals": {
       "population": 16950795
@@ -479,7 +501,8 @@
       "iso2": "CV",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -504,7 +527,8 @@
       "iso2": "MR",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -530,11 +554,13 @@
       "iso2": "BW",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q963"
+      "wikidata:Q963",
+      "finite:landlocked-countries:botswana"
     ],
     "familiaritySignals": {
       "population": 2562122
@@ -555,7 +581,8 @@
       "iso2": "NA",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -581,11 +608,13 @@
       "iso2": "ZM",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q953"
+      "wikidata:Q953",
+      "finite:landlocked-countries:zambia"
     ],
     "familiaritySignals": {
       "population": 21913874
@@ -606,7 +635,8 @@
       "iso2": "MZ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -631,7 +661,8 @@
       "iso2": "GW",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -656,7 +687,8 @@
       "iso2": "GQ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -681,11 +713,13 @@
       "iso2": "LS",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q1013"
+      "wikidata:Q1013",
+      "finite:landlocked-countries:lesotho"
     ],
     "familiaritySignals": {
       "population": 2363325
@@ -709,11 +743,13 @@
       "iso2": "SZ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q1050"
+      "wikidata:Q1050",
+      "finite:landlocked-countries:eswatini"
     ],
     "familiaritySignals": {
       "population": 1256174
@@ -735,11 +771,13 @@
       "iso2": "MW",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q1020"
+      "wikidata:Q1020",
+      "finite:landlocked-countries:malawi"
     ],
     "familiaritySignals": {
       "population": 22216120
@@ -761,11 +799,13 @@
       "iso2": "RW",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q1037"
+      "wikidata:Q1037",
+      "finite:landlocked-countries:rwanda"
     ],
     "familiaritySignals": {
       "population": 14569341
@@ -787,7 +827,8 @@
       "iso2": "SC",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -812,7 +853,8 @@
       "iso2": "DJ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -838,7 +880,8 @@
       "iso2": "KM",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -864,7 +907,8 @@
       "iso2": "ST",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -890,11 +934,13 @@
       "iso2": "CF",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q929"
+      "wikidata:Q929",
+      "finite:landlocked-countries:central-african-republic"
     ],
     "familiaritySignals": {
       "population": 5513282
@@ -915,11 +961,13 @@
       "iso2": "TD",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q657"
+      "wikidata:Q657",
+      "finite:landlocked-countries:chad"
     ],
     "familiaritySignals": {
       "population": 21003705
@@ -941,7 +989,8 @@
       "iso2": "BR",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -966,7 +1015,8 @@
       "iso2": "AR",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -991,7 +1041,8 @@
       "iso2": "CL",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1016,7 +1067,8 @@
       "iso2": "PE",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1041,7 +1093,8 @@
       "iso2": "CO",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1068,7 +1121,8 @@
       "iso2": "VE",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1093,7 +1147,8 @@
       "iso2": "EC",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1107,7 +1162,8 @@
     "id": "saffilion:country:bolivia",
     "name": "Bolivia",
     "aliases": [
-      "Bolivia Plurinational State"
+      "Bolivia Plurinational State",
+      "Plurinational State of Bolivia"
     ],
     "types": [
       "country"
@@ -1122,11 +1178,13 @@
       "iso2": "BO",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q750"
+      "wikidata:Q750",
+      "finite:landlocked-countries:bolivia"
     ],
     "familiaritySignals": {
       "population": 12581843
@@ -1147,7 +1205,8 @@
       "iso2": "UY",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1173,11 +1232,13 @@
       "iso2": "PY",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q733"
+      "wikidata:Q733",
+      "finite:landlocked-countries:paraguay"
     ],
     "familiaritySignals": {
       "population": 7013078
@@ -1198,7 +1259,8 @@
       "iso2": "GY",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1223,7 +1285,8 @@
       "iso2": "SR",
       "continents": [
         "South America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1285,7 +1348,8 @@
       "iso2": "BE",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1310,7 +1374,8 @@
       "iso2": "BD",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1336,7 +1401,8 @@
       "iso2": "BG",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1362,7 +1428,8 @@
       "iso2": "BS",
       "continents": [
         "North America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1387,7 +1454,8 @@
       "iso2": "BH",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1412,11 +1480,13 @@
       "iso2": "BY",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q184"
+      "wikidata:Q184",
+      "finite:landlocked-countries:belarus"
     ],
     "familiaritySignals": {
       "population": 9085991
@@ -1437,7 +1507,8 @@
       "iso2": "BZ",
       "continents": [
         "North America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1463,7 +1534,8 @@
       "iso2": "BA",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1488,7 +1560,8 @@
       "iso2": "BB",
       "continents": [
         "North America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1513,7 +1586,8 @@
       "iso2": "BJ",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1539,11 +1613,13 @@
       "iso2": "BT",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q917"
+      "wikidata:Q917",
+      "finite:landlocked-countries:bhutan"
     ],
     "familiaritySignals": {
       "population": 796682
@@ -1564,11 +1640,13 @@
       "iso2": "BI",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q967"
+      "wikidata:Q967",
+      "finite:landlocked-countries:burundi"
     ],
     "familiaritySignals": {
       "population": 14390003
@@ -1589,7 +1667,8 @@
       "iso2": "BN",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -1605,37 +1684,19 @@
     "aliases": [],
     "types": [
       "city",
-      "town",
-      "populated-place",
       "capital"
     ],
     "props": {
       "promptIds": [
-        "geo-04",
-        "sa-02"
+        "geo-04"
       ],
-      "country": "South Africa",
-      "featureCode": "PPL",
       "capitalOf": "United Kingdom",
       "continents": [
         "Europe"
-      ],
-      "province": "Limpopo",
-      "initial": "l",
-      "ending": "n",
-      "letters": [
-        "l",
-        "o",
-        "n",
-        "d"
-      ],
-      "nameLength": 6,
-      "wordCount": 1
+      ]
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "geonames:982299",
-      "geonames:982300",
       "wikidata:Q84"
     ],
     "familiaritySignals": {
@@ -1699,38 +1760,19 @@
     "aliases": [],
     "types": [
       "city",
-      "town",
-      "populated-place",
       "capital"
     ],
     "props": {
       "promptIds": [
-        "geo-04",
-        "sa-02"
+        "geo-04"
       ],
-      "country": "South Africa",
-      "featureCode": "PPL",
       "capitalOf": "Germany",
       "continents": [
         "Europe"
-      ],
-      "province": "Free State",
-      "initial": "b",
-      "ending": "n",
-      "letters": [
-        "b",
-        "e",
-        "r",
-        "l",
-        "i",
-        "n"
-      ],
-      "nameLength": 6,
-      "wordCount": 1
+      ]
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "geonames:1019884",
       "wikidata:Q64"
     ],
     "familiaritySignals": {
@@ -1744,39 +1786,19 @@
     "aliases": [],
     "types": [
       "city",
-      "town",
-      "populated-place",
       "capital"
     ],
     "props": {
       "promptIds": [
-        "geo-04",
-        "sa-02"
+        "geo-04"
       ],
-      "country": "South Africa",
-      "featureCode": "PPL",
       "capitalOf": "Kingdom of the Netherlands",
       "continents": [
         "Europe"
-      ],
-      "province": "Eastern Cape",
-      "initial": "a",
-      "ending": "m",
-      "letters": [
-        "a",
-        "m",
-        "s",
-        "t",
-        "e",
-        "r",
-        "d"
-      ],
-      "nameLength": 9,
-      "wordCount": 1
+      ]
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "geonames:1022856",
       "wikidata:Q727"
     ],
     "familiaritySignals": {
@@ -2364,7 +2386,8 @@
       "iso2": "JP",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2389,7 +2412,8 @@
       "iso2": "IS",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2414,7 +2438,8 @@
       "iso2": "NZ",
       "continents": [
         "Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2439,7 +2464,8 @@
       "iso2": "MG",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2464,7 +2490,8 @@
       "iso2": "GB",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2489,7 +2516,8 @@
       "iso2": "ID",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2514,7 +2542,8 @@
       "iso2": "LK",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2539,7 +2568,8 @@
       "iso2": "CU",
       "continents": [
         "North America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2564,7 +2594,8 @@
       "iso2": "JM",
       "continents": [
         "North America"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2590,7 +2621,8 @@
       "iso2": "IE",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2615,7 +2647,8 @@
       "iso2": "PH",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2642,7 +2675,8 @@
       "iso2": "MT",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2667,7 +2701,8 @@
       "iso2": "FJ",
       "continents": [
         "Insular Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2694,7 +2729,8 @@
       "iso2": "CY",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2709,7 +2745,9 @@
     "name": "Singapore",
     "aliases": [],
     "types": [
-      "country"
+      "country",
+      "city",
+      "capital"
     ],
     "props": {
       "promptIds": [
@@ -2719,14 +2757,17 @@
       "iso2": "SG",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false,
+      "capitalOf": "Singapore"
     },
     "sourceIds": [
       "saffilion:launch-bank",
       "wikidata:Q334"
     ],
     "familiaritySignals": {
-      "population": 6111175
+      "population": 6111175,
+      "countryPopulation": 6111175
     }
   },
   {
@@ -2744,7 +2785,8 @@
       "iso2": "MU",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2769,7 +2811,8 @@
       "iso2": "WS",
       "continents": [
         "Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2794,7 +2837,8 @@
       "iso2": "MV",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2819,7 +2863,8 @@
       "iso2": "VU",
       "continents": [
         "Insular Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2844,7 +2889,8 @@
       "iso2": "NR",
       "continents": [
         "Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2870,7 +2916,8 @@
       "continents": [
         "Insular Oceania",
         "Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2896,7 +2943,8 @@
       "continents": [
         "Insular Oceania",
         "Oceania"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2922,7 +2970,8 @@
       "iso2": "ES",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2948,7 +2997,8 @@
       "iso2": "FR",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -2974,7 +3024,8 @@
       "iso2": "IT",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3000,7 +3051,8 @@
       "iso2": "GR",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3026,7 +3078,8 @@
       "continents": [
         "Europe",
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3051,7 +3104,8 @@
       "iso2": "TN",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3077,7 +3131,8 @@
       "iso2": "HR",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3102,7 +3157,8 @@
       "iso2": "IL",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3127,7 +3183,8 @@
       "iso2": "SY",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3152,7 +3209,8 @@
       "iso2": "AL",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3177,7 +3235,8 @@
       "iso2": "LB",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3202,7 +3261,8 @@
       "iso2": "ME",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3227,7 +3287,8 @@
       "iso2": "LY",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3242,25 +3303,30 @@
     "name": "Monaco",
     "aliases": [],
     "types": [
-      "country"
+      "country",
+      "city",
+      "capital"
     ],
     "props": {
+      "capitalOf": "Monaco",
+      "continents": [
+        "Europe"
+      ],
       "promptIds": [
         "geo-06",
         "geo-08"
       ],
       "sovereign": true,
-      "iso2": "MC",
-      "continents": [
-        "Europe"
-      ]
+      "landlocked": false,
+      "iso2": "MC"
     },
     "sourceIds": [
       "saffilion:launch-bank",
       "wikidata:Q235"
     ],
     "familiaritySignals": {
-      "population": 38341
+      "population": 38341,
+      "countryPopulation": 38341
     }
   },
   {
@@ -3279,7 +3345,8 @@
       "iso2": "SI",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3306,7 +3373,8 @@
       "iso2": "PS",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3331,11 +3399,13 @@
       "iso2": "CH",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q39"
+      "wikidata:Q39",
+      "finite:landlocked-countries:switzerland"
     ],
     "familiaritySignals": {
       "population": 9092436
@@ -3357,11 +3427,13 @@
       "iso2": "AT",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q40"
+      "wikidata:Q40",
+      "finite:landlocked-countries:austria"
     ],
     "familiaritySignals": {
       "population": 9208163
@@ -3382,11 +3454,13 @@
       "iso2": "NP",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q837"
+      "wikidata:Q837",
+      "finite:landlocked-countries:nepal"
     ],
     "familiaritySignals": {
       "population": 29618118
@@ -3407,11 +3481,13 @@
       "iso2": "AF",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q889"
+      "wikidata:Q889",
+      "finite:landlocked-countries:afghanistan"
     ],
     "familiaritySignals": {
       "population": 43844111
@@ -3432,11 +3508,13 @@
       "iso2": "MN",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q711"
+      "wikidata:Q711",
+      "finite:landlocked-countries:mongolia"
     ],
     "familiaritySignals": {
       "population": 3568978
@@ -3452,10 +3530,13 @@
     "props": {
       "promptIds": [
         "geo-07"
-      ]
+      ],
+      "sovereign": true,
+      "landlocked": true
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "finite:landlocked-countries:czechia"
     ],
     "familiaritySignals": {}
   },
@@ -3474,11 +3555,13 @@
       "iso2": "RS",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q403"
+      "wikidata:Q403",
+      "finite:landlocked-countries:serbia"
     ],
     "familiaritySignals": {
       "population": 6549143
@@ -3499,11 +3582,13 @@
       "iso2": "HU",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q28"
+      "wikidata:Q28",
+      "finite:landlocked-countries:hungary"
     ],
     "familiaritySignals": {
       "population": 9514251
@@ -3524,11 +3609,13 @@
       "iso2": "SS",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q958"
+      "wikidata:Q958",
+      "finite:landlocked-countries:south-sudan"
     ],
     "familiaritySignals": {
       "population": 12188788
@@ -3550,11 +3637,13 @@
       "continents": [
         "Europe",
         "Asia"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q232"
+      "wikidata:Q232",
+      "finite:landlocked-countries:kazakhstan"
     ],
     "familiaritySignals": {
       "population": 20843754
@@ -3563,7 +3652,10 @@
   {
     "id": "saffilion:country:laos",
     "name": "Laos",
-    "aliases": [],
+    "aliases": [
+      "Lao People's Democratic Republic",
+      "Lao PDR"
+    ],
     "types": [
       "country"
     ],
@@ -3575,11 +3667,13 @@
       "iso2": "LA",
       "continents": [
         "Asia"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q819"
+      "wikidata:Q819",
+      "finite:landlocked-countries:laos"
     ],
     "familiaritySignals": {
       "population": 7873046
@@ -3600,11 +3694,13 @@
       "iso2": "ML",
       "continents": [
         "Africa"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q912"
+      "wikidata:Q912",
+      "finite:landlocked-countries:mali"
     ],
     "familiaritySignals": {
       "population": 25198821
@@ -3625,11 +3721,13 @@
       "iso2": "LI",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q347"
+      "wikidata:Q347",
+      "finite:landlocked-countries:liechtenstein"
     ],
     "familiaritySignals": {
       "population": 41024
@@ -3651,11 +3749,13 @@
       "iso2": "SM",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q238"
+      "wikidata:Q238",
+      "finite:landlocked-countries:san-marino"
     ],
     "familiaritySignals": {
       "population": 34109
@@ -3664,27 +3764,36 @@
   {
     "id": "saffilion:country:vatican-city",
     "name": "Vatican City",
-    "aliases": [],
+    "aliases": [
+      "Vatican City State",
+      "Holy See"
+    ],
     "types": [
-      "country"
+      "country",
+      "city",
+      "capital"
     ],
     "props": {
+      "capitalOf": "Vatican City",
+      "continents": [
+        "Europe"
+      ],
       "promptIds": [
         "geo-07",
         "geo-08"
       ],
       "sovereign": true,
-      "iso2": "VA",
-      "continents": [
-        "Europe"
-      ]
+      "landlocked": true,
+      "iso2": "VA"
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q237"
+      "wikidata:Q237",
+      "finite:landlocked-countries:vatican-city"
     ],
     "familiaritySignals": {
-      "population": 921
+      "population": 921,
+      "countryPopulation": 921
     }
   },
   {
@@ -3702,7 +3811,8 @@
       "iso2": "DE",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3727,7 +3837,8 @@
       "iso2": "PT",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3769,7 +3880,8 @@
       "iso2": "LV",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3794,7 +3906,8 @@
       "iso2": "LT",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3819,7 +3932,8 @@
       "iso2": "FI",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3844,7 +3958,8 @@
       "iso2": "EE",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": false
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -3869,11 +3984,13 @@
       "iso2": "SK",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q214"
+      "wikidata:Q214",
+      "finite:landlocked-countries:slovakia"
     ],
     "familiaritySignals": {
       "population": 5413813
@@ -3894,11 +4011,13 @@
       "iso2": "AD",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q228"
+      "wikidata:Q228",
+      "finite:landlocked-countries:andorra"
     ],
     "familiaritySignals": {
       "population": 82904
@@ -3919,11 +4038,13 @@
       "iso2": "LU",
       "continents": [
         "Europe"
-      ]
+      ],
+      "landlocked": true
     },
     "sourceIds": [
       "saffilion:launch-bank",
-      "wikidata:Q32"
+      "wikidata:Q32",
+      "finite:landlocked-countries:luxembourg"
     ],
     "familiaritySignals": {
       "population": 686970
@@ -9038,654 +9159,6 @@
       "saffilion:launch-bank"
     ],
     "familiaritySignals": {}
-  },
-  {
-    "id": "saffilion:chemical-element:oxygen",
-    "name": "Oxygen",
-    "aliases": [
-      "O"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 8,
-      "symbol": "O"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 8
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:hydrogen",
-    "name": "Hydrogen",
-    "aliases": [
-      "H"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 1,
-      "symbol": "H"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 1
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:carbon",
-    "name": "Carbon",
-    "aliases": [
-      "C"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 6,
-      "symbol": "C"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 6
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:iron",
-    "name": "Iron",
-    "aliases": [
-      "Fe"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 26,
-      "symbol": "Fe"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 26
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:sodium",
-    "name": "Sodium",
-    "aliases": [
-      "Na"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 11,
-      "symbol": "Na"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 11
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:silicon",
-    "name": "Silicon",
-    "aliases": [
-      "Si"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 14,
-      "symbol": "Si"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 14
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:gold",
-    "name": "Gold",
-    "aliases": [
-      "Au"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 79,
-      "symbol": "Au"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 79
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:silver",
-    "name": "Silver",
-    "aliases": [
-      "Ag"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 47,
-      "symbol": "Ag"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 47
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:copper",
-    "name": "Copper",
-    "aliases": [
-      "Cu"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 29,
-      "symbol": "Cu"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 29
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:potassium",
-    "name": "Potassium",
-    "aliases": [
-      "K"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 19,
-      "symbol": "K"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 19
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:zinc",
-    "name": "Zinc",
-    "aliases": [
-      "Zn"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 30,
-      "symbol": "Zn"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 30
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:helium",
-    "name": "Helium",
-    "aliases": [
-      "He"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 2,
-      "symbol": "He"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 2
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:nitrogen",
-    "name": "Nitrogen",
-    "aliases": [
-      "N"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 7,
-      "symbol": "N"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 7
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:calcium",
-    "name": "Calcium",
-    "aliases": [
-      "Ca"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 20,
-      "symbol": "Ca"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 20
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:magnesium",
-    "name": "Magnesium",
-    "aliases": [
-      "Mg"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 12,
-      "symbol": "Mg"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 12
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:chlorine",
-    "name": "Chlorine",
-    "aliases": [
-      "Cl"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 17,
-      "symbol": "Cl"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 17
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:tungsten",
-    "name": "Tungsten",
-    "aliases": [
-      "W"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 74,
-      "symbol": "W"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 74
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:cobalt",
-    "name": "Cobalt",
-    "aliases": [
-      "Co"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 27,
-      "symbol": "Co"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 27
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:molybdenum",
-    "name": "Molybdenum",
-    "aliases": [
-      "Mo"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 42,
-      "symbol": "Mo"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 42
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:antimony",
-    "name": "Antimony",
-    "aliases": [
-      "Sb"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 51,
-      "symbol": "Sb"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 51
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:bismuth",
-    "name": "Bismuth",
-    "aliases": [
-      "Bi"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 83,
-      "symbol": "Bi"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 83
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:xenon",
-    "name": "Xenon",
-    "aliases": [
-      "Xe"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 54,
-      "symbol": "Xe"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 54
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:rhenium",
-    "name": "Rhenium",
-    "aliases": [
-      "Re"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 75,
-      "symbol": "Re"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 75
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:tellurium",
-    "name": "Tellurium",
-    "aliases": [
-      "Te"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 52,
-      "symbol": "Te"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 52
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:hafnium",
-    "name": "Hafnium",
-    "aliases": [
-      "Hf"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 72,
-      "symbol": "Hf"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 72
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:livermorium",
-    "name": "Livermorium",
-    "aliases": [
-      "Lv"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 116,
-      "symbol": "Lv"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 116
-    }
-  },
-  {
-    "id": "saffilion:chemical-element:meitnerium",
-    "name": "Meitnerium",
-    "aliases": [
-      "Mt"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 109,
-      "symbol": "Mt"
-    },
-    "sourceIds": [
-      "saffilion:launch-bank",
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 109
-    }
   },
   {
     "id": "saffilion:answer:science-04:solar-energy",
@@ -30347,7 +29820,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:english"
     ],
     "familiaritySignals": {}
   },
@@ -30369,7 +29843,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:isizulu"
     ],
     "familiaritySignals": {}
   },
@@ -30391,7 +29866,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:isixhosa"
     ],
     "familiaritySignals": {}
   },
@@ -30411,7 +29887,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:afrikaans"
     ],
     "familiaritySignals": {}
   },
@@ -30446,7 +29923,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:sepedi"
     ],
     "familiaritySignals": {}
   },
@@ -30466,7 +29944,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:setswana"
     ],
     "familiaritySignals": {}
   },
@@ -30486,7 +29965,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:sesotho"
     ],
     "familiaritySignals": {}
   },
@@ -30521,7 +30001,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:tshivenda"
     ],
     "familiaritySignals": {}
   },
@@ -30541,7 +30022,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:siswati"
     ],
     "familiaritySignals": {}
   },
@@ -30561,7 +30043,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:isindebele"
     ],
     "familiaritySignals": {}
   },
@@ -30596,14 +30079,17 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:xitsonga"
     ],
     "familiaritySignals": {}
   },
   {
     "id": "saffilion:language:south-african-sign-language",
     "name": "South African Sign Language",
-    "aliases": [],
+    "aliases": [
+      "SASL"
+    ],
     "types": [
       "language"
     ],
@@ -30616,7 +30102,8 @@
       ]
     },
     "sourceIds": [
-      "saffilion:launch-bank"
+      "saffilion:launch-bank",
+      "za-government:official-language:south-african-sign-language"
     ],
     "familiaritySignals": {}
   },
@@ -35535,10 +35022,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPLA",
-      "capitalOf": "South Africa",
-      "continents": [
-        "Africa"
-      ],
       "province": "Western Cape",
       "initial": "c",
       "ending": "n",
@@ -35553,7 +35036,11 @@
         "n"
       ],
       "nameLength": 8,
-      "wordCount": 2
+      "wordCount": 2,
+      "capitalOf": "South Africa",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -35618,10 +35105,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPLC",
-      "capitalOf": "South Africa",
-      "continents": [
-        "Africa"
-      ],
       "province": "Gauteng",
       "initial": "p",
       "ending": "a",
@@ -35635,7 +35118,11 @@
         "a"
       ],
       "nameLength": 8,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "South Africa",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -35814,10 +35301,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPLA",
-      "capitalOf": "South Africa",
-      "continents": [
-        "Africa"
-      ],
       "province": "Free State",
       "initial": "b",
       "ending": "n",
@@ -35833,7 +35316,11 @@
         "i"
       ],
       "nameLength": 12,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "South Africa",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "saffilion:launch-bank",
@@ -39447,2099 +38934,6 @@
       "saffilion:launch-bank"
     ],
     "familiaritySignals": {}
-  },
-  {
-    "id": "pubchem:element:3",
-    "name": "Lithium",
-    "aliases": [
-      "Li"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 3,
-      "symbol": "Li"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 3
-    }
-  },
-  {
-    "id": "pubchem:element:4",
-    "name": "Beryllium",
-    "aliases": [
-      "Be"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 4,
-      "symbol": "Be"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 4
-    }
-  },
-  {
-    "id": "pubchem:element:5",
-    "name": "Boron",
-    "aliases": [
-      "B"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 5,
-      "symbol": "B"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 5
-    }
-  },
-  {
-    "id": "pubchem:element:9",
-    "name": "Fluorine",
-    "aliases": [
-      "F"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 9,
-      "symbol": "F"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 9
-    }
-  },
-  {
-    "id": "pubchem:element:10",
-    "name": "Neon",
-    "aliases": [
-      "Ne"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 10,
-      "symbol": "Ne"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 10
-    }
-  },
-  {
-    "id": "pubchem:element:13",
-    "name": "Aluminum",
-    "aliases": [
-      "Al"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 13,
-      "symbol": "Al"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 13
-    }
-  },
-  {
-    "id": "pubchem:element:15",
-    "name": "Phosphorus",
-    "aliases": [
-      "P"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 15,
-      "symbol": "P"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 15
-    }
-  },
-  {
-    "id": "pubchem:element:16",
-    "name": "Sulfur",
-    "aliases": [
-      "S"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 16,
-      "symbol": "S"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 16
-    }
-  },
-  {
-    "id": "pubchem:element:18",
-    "name": "Argon",
-    "aliases": [
-      "Ar"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 18,
-      "symbol": "Ar"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 18
-    }
-  },
-  {
-    "id": "pubchem:element:21",
-    "name": "Scandium",
-    "aliases": [
-      "Sc"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 21,
-      "symbol": "Sc"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 21
-    }
-  },
-  {
-    "id": "pubchem:element:22",
-    "name": "Titanium",
-    "aliases": [
-      "Ti"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 22,
-      "symbol": "Ti"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 22
-    }
-  },
-  {
-    "id": "pubchem:element:23",
-    "name": "Vanadium",
-    "aliases": [
-      "V"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 23,
-      "symbol": "V"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 23
-    }
-  },
-  {
-    "id": "pubchem:element:24",
-    "name": "Chromium",
-    "aliases": [
-      "Cr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 24,
-      "symbol": "Cr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 24
-    }
-  },
-  {
-    "id": "pubchem:element:25",
-    "name": "Manganese",
-    "aliases": [
-      "Mn"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 25,
-      "symbol": "Mn"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 25
-    }
-  },
-  {
-    "id": "pubchem:element:28",
-    "name": "Nickel",
-    "aliases": [
-      "Ni"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 28,
-      "symbol": "Ni"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 28
-    }
-  },
-  {
-    "id": "pubchem:element:31",
-    "name": "Gallium",
-    "aliases": [
-      "Ga"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 31,
-      "symbol": "Ga"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 31
-    }
-  },
-  {
-    "id": "pubchem:element:32",
-    "name": "Germanium",
-    "aliases": [
-      "Ge"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 32,
-      "symbol": "Ge"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 32
-    }
-  },
-  {
-    "id": "pubchem:element:33",
-    "name": "Arsenic",
-    "aliases": [
-      "As"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 33,
-      "symbol": "As"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 33
-    }
-  },
-  {
-    "id": "pubchem:element:34",
-    "name": "Selenium",
-    "aliases": [
-      "Se"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 34,
-      "symbol": "Se"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 34
-    }
-  },
-  {
-    "id": "pubchem:element:35",
-    "name": "Bromine",
-    "aliases": [
-      "Br"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 35,
-      "symbol": "Br"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 35
-    }
-  },
-  {
-    "id": "pubchem:element:36",
-    "name": "Krypton",
-    "aliases": [
-      "Kr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 36,
-      "symbol": "Kr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 36
-    }
-  },
-  {
-    "id": "pubchem:element:37",
-    "name": "Rubidium",
-    "aliases": [
-      "Rb"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 37,
-      "symbol": "Rb"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 37
-    }
-  },
-  {
-    "id": "pubchem:element:38",
-    "name": "Strontium",
-    "aliases": [
-      "Sr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 38,
-      "symbol": "Sr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 38
-    }
-  },
-  {
-    "id": "pubchem:element:39",
-    "name": "Yttrium",
-    "aliases": [
-      "Y"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 39,
-      "symbol": "Y"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 39
-    }
-  },
-  {
-    "id": "pubchem:element:40",
-    "name": "Zirconium",
-    "aliases": [
-      "Zr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 40,
-      "symbol": "Zr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 40
-    }
-  },
-  {
-    "id": "pubchem:element:41",
-    "name": "Niobium",
-    "aliases": [
-      "Nb"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 41,
-      "symbol": "Nb"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 41
-    }
-  },
-  {
-    "id": "pubchem:element:43",
-    "name": "Technetium",
-    "aliases": [
-      "Tc"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 43,
-      "symbol": "Tc"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 43
-    }
-  },
-  {
-    "id": "pubchem:element:44",
-    "name": "Ruthenium",
-    "aliases": [
-      "Ru"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 44,
-      "symbol": "Ru"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 44
-    }
-  },
-  {
-    "id": "pubchem:element:45",
-    "name": "Rhodium",
-    "aliases": [
-      "Rh"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 45,
-      "symbol": "Rh"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 45
-    }
-  },
-  {
-    "id": "pubchem:element:46",
-    "name": "Palladium",
-    "aliases": [
-      "Pd"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 46,
-      "symbol": "Pd"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 46
-    }
-  },
-  {
-    "id": "pubchem:element:48",
-    "name": "Cadmium",
-    "aliases": [
-      "Cd"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 48,
-      "symbol": "Cd"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 48
-    }
-  },
-  {
-    "id": "pubchem:element:49",
-    "name": "Indium",
-    "aliases": [
-      "In"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 49,
-      "symbol": "In"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 49
-    }
-  },
-  {
-    "id": "pubchem:element:50",
-    "name": "Tin",
-    "aliases": [
-      "Sn"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 50,
-      "symbol": "Sn"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 50
-    }
-  },
-  {
-    "id": "pubchem:element:53",
-    "name": "Iodine",
-    "aliases": [
-      "I"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 53,
-      "symbol": "I"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 53
-    }
-  },
-  {
-    "id": "pubchem:element:55",
-    "name": "Cesium",
-    "aliases": [
-      "Cs"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 55,
-      "symbol": "Cs"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 55
-    }
-  },
-  {
-    "id": "pubchem:element:56",
-    "name": "Barium",
-    "aliases": [
-      "Ba"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 56,
-      "symbol": "Ba"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 56
-    }
-  },
-  {
-    "id": "pubchem:element:57",
-    "name": "Lanthanum",
-    "aliases": [
-      "La"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 57,
-      "symbol": "La"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 57
-    }
-  },
-  {
-    "id": "pubchem:element:58",
-    "name": "Cerium",
-    "aliases": [
-      "Ce"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 58,
-      "symbol": "Ce"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 58
-    }
-  },
-  {
-    "id": "pubchem:element:59",
-    "name": "Praseodymium",
-    "aliases": [
-      "Pr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 59,
-      "symbol": "Pr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 59
-    }
-  },
-  {
-    "id": "pubchem:element:60",
-    "name": "Neodymium",
-    "aliases": [
-      "Nd"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 60,
-      "symbol": "Nd"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 60
-    }
-  },
-  {
-    "id": "pubchem:element:61",
-    "name": "Promethium",
-    "aliases": [
-      "Pm"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 61,
-      "symbol": "Pm"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 61
-    }
-  },
-  {
-    "id": "pubchem:element:62",
-    "name": "Samarium",
-    "aliases": [
-      "Sm"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 62,
-      "symbol": "Sm"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 62
-    }
-  },
-  {
-    "id": "pubchem:element:63",
-    "name": "Europium",
-    "aliases": [
-      "Eu"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 63,
-      "symbol": "Eu"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 63
-    }
-  },
-  {
-    "id": "pubchem:element:64",
-    "name": "Gadolinium",
-    "aliases": [
-      "Gd"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 64,
-      "symbol": "Gd"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 64
-    }
-  },
-  {
-    "id": "pubchem:element:65",
-    "name": "Terbium",
-    "aliases": [
-      "Tb"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 65,
-      "symbol": "Tb"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 65
-    }
-  },
-  {
-    "id": "pubchem:element:66",
-    "name": "Dysprosium",
-    "aliases": [
-      "Dy"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 66,
-      "symbol": "Dy"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 66
-    }
-  },
-  {
-    "id": "pubchem:element:67",
-    "name": "Holmium",
-    "aliases": [
-      "Ho"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 67,
-      "symbol": "Ho"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 67
-    }
-  },
-  {
-    "id": "pubchem:element:68",
-    "name": "Erbium",
-    "aliases": [
-      "Er"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 68,
-      "symbol": "Er"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 68
-    }
-  },
-  {
-    "id": "pubchem:element:69",
-    "name": "Thulium",
-    "aliases": [
-      "Tm"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 69,
-      "symbol": "Tm"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 69
-    }
-  },
-  {
-    "id": "pubchem:element:70",
-    "name": "Ytterbium",
-    "aliases": [
-      "Yb"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 70,
-      "symbol": "Yb"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 70
-    }
-  },
-  {
-    "id": "pubchem:element:71",
-    "name": "Lutetium",
-    "aliases": [
-      "Lu"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 71,
-      "symbol": "Lu"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 71
-    }
-  },
-  {
-    "id": "pubchem:element:73",
-    "name": "Tantalum",
-    "aliases": [
-      "Ta"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 73,
-      "symbol": "Ta"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 73
-    }
-  },
-  {
-    "id": "pubchem:element:76",
-    "name": "Osmium",
-    "aliases": [
-      "Os"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 76,
-      "symbol": "Os"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 76
-    }
-  },
-  {
-    "id": "pubchem:element:77",
-    "name": "Iridium",
-    "aliases": [
-      "Ir"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 77,
-      "symbol": "Ir"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 77
-    }
-  },
-  {
-    "id": "pubchem:element:78",
-    "name": "Platinum",
-    "aliases": [
-      "Pt"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 78,
-      "symbol": "Pt"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 78
-    }
-  },
-  {
-    "id": "pubchem:element:80",
-    "name": "Mercury",
-    "aliases": [
-      "Hg"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 80,
-      "symbol": "Hg"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 80
-    }
-  },
-  {
-    "id": "pubchem:element:81",
-    "name": "Thallium",
-    "aliases": [
-      "Tl"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 81,
-      "symbol": "Tl"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 81
-    }
-  },
-  {
-    "id": "pubchem:element:82",
-    "name": "Lead",
-    "aliases": [
-      "Pb"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 82,
-      "symbol": "Pb"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 82
-    }
-  },
-  {
-    "id": "pubchem:element:84",
-    "name": "Polonium",
-    "aliases": [
-      "Po"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 84,
-      "symbol": "Po"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 84
-    }
-  },
-  {
-    "id": "pubchem:element:85",
-    "name": "Astatine",
-    "aliases": [
-      "At"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 85,
-      "symbol": "At"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 85
-    }
-  },
-  {
-    "id": "pubchem:element:86",
-    "name": "Radon",
-    "aliases": [
-      "Rn"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 86,
-      "symbol": "Rn"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 86
-    }
-  },
-  {
-    "id": "pubchem:element:87",
-    "name": "Francium",
-    "aliases": [
-      "Fr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 87,
-      "symbol": "Fr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 87
-    }
-  },
-  {
-    "id": "pubchem:element:88",
-    "name": "Radium",
-    "aliases": [
-      "Ra"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 88,
-      "symbol": "Ra"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 88
-    }
-  },
-  {
-    "id": "pubchem:element:89",
-    "name": "Actinium",
-    "aliases": [
-      "Ac"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 89,
-      "symbol": "Ac"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 89
-    }
-  },
-  {
-    "id": "pubchem:element:90",
-    "name": "Thorium",
-    "aliases": [
-      "Th"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 90,
-      "symbol": "Th"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 90
-    }
-  },
-  {
-    "id": "pubchem:element:91",
-    "name": "Protactinium",
-    "aliases": [
-      "Pa"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 91,
-      "symbol": "Pa"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 91
-    }
-  },
-  {
-    "id": "pubchem:element:92",
-    "name": "Uranium",
-    "aliases": [
-      "U"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 92,
-      "symbol": "U"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 92
-    }
-  },
-  {
-    "id": "pubchem:element:93",
-    "name": "Neptunium",
-    "aliases": [
-      "Np"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 93,
-      "symbol": "Np"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 93
-    }
-  },
-  {
-    "id": "pubchem:element:94",
-    "name": "Plutonium",
-    "aliases": [
-      "Pu"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 94,
-      "symbol": "Pu"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 94
-    }
-  },
-  {
-    "id": "pubchem:element:95",
-    "name": "Americium",
-    "aliases": [
-      "Am"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 95,
-      "symbol": "Am"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 95
-    }
-  },
-  {
-    "id": "pubchem:element:96",
-    "name": "Curium",
-    "aliases": [
-      "Cm"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 96,
-      "symbol": "Cm"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 96
-    }
-  },
-  {
-    "id": "pubchem:element:97",
-    "name": "Berkelium",
-    "aliases": [
-      "Bk"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 97,
-      "symbol": "Bk"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 97
-    }
-  },
-  {
-    "id": "pubchem:element:98",
-    "name": "Californium",
-    "aliases": [
-      "Cf"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 98,
-      "symbol": "Cf"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 98
-    }
-  },
-  {
-    "id": "pubchem:element:99",
-    "name": "Einsteinium",
-    "aliases": [
-      "Es"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 99,
-      "symbol": "Es"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 99
-    }
-  },
-  {
-    "id": "pubchem:element:100",
-    "name": "Fermium",
-    "aliases": [
-      "Fm"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 100,
-      "symbol": "Fm"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 100
-    }
-  },
-  {
-    "id": "pubchem:element:101",
-    "name": "Mendelevium",
-    "aliases": [
-      "Md"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 101,
-      "symbol": "Md"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 101
-    }
-  },
-  {
-    "id": "pubchem:element:102",
-    "name": "Nobelium",
-    "aliases": [
-      "No"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 102,
-      "symbol": "No"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 102
-    }
-  },
-  {
-    "id": "pubchem:element:103",
-    "name": "Lawrencium",
-    "aliases": [
-      "Lr"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 103,
-      "symbol": "Lr"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 103
-    }
-  },
-  {
-    "id": "pubchem:element:104",
-    "name": "Rutherfordium",
-    "aliases": [
-      "Rf"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 104,
-      "symbol": "Rf"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 104
-    }
-  },
-  {
-    "id": "pubchem:element:105",
-    "name": "Dubnium",
-    "aliases": [
-      "Db"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 105,
-      "symbol": "Db"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 105
-    }
-  },
-  {
-    "id": "pubchem:element:106",
-    "name": "Seaborgium",
-    "aliases": [
-      "Sg"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 106,
-      "symbol": "Sg"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 106
-    }
-  },
-  {
-    "id": "pubchem:element:107",
-    "name": "Bohrium",
-    "aliases": [
-      "Bh"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 107,
-      "symbol": "Bh"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 107
-    }
-  },
-  {
-    "id": "pubchem:element:108",
-    "name": "Hassium",
-    "aliases": [
-      "Hs"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 108,
-      "symbol": "Hs"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 108
-    }
-  },
-  {
-    "id": "pubchem:element:110",
-    "name": "Darmstadtium",
-    "aliases": [
-      "Ds"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 110,
-      "symbol": "Ds"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 110
-    }
-  },
-  {
-    "id": "pubchem:element:111",
-    "name": "Roentgenium",
-    "aliases": [
-      "Rg"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 111,
-      "symbol": "Rg"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 111
-    }
-  },
-  {
-    "id": "pubchem:element:112",
-    "name": "Copernicium",
-    "aliases": [
-      "Cn"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 112,
-      "symbol": "Cn"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 112
-    }
-  },
-  {
-    "id": "pubchem:element:113",
-    "name": "Nihonium",
-    "aliases": [
-      "Nh"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 113,
-      "symbol": "Nh"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 113
-    }
-  },
-  {
-    "id": "pubchem:element:114",
-    "name": "Flerovium",
-    "aliases": [
-      "Fl"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 114,
-      "symbol": "Fl"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 114
-    }
-  },
-  {
-    "id": "pubchem:element:115",
-    "name": "Moscovium",
-    "aliases": [
-      "Mc"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 115,
-      "symbol": "Mc"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 115
-    }
-  },
-  {
-    "id": "pubchem:element:117",
-    "name": "Tennessine",
-    "aliases": [
-      "Ts"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 117,
-      "symbol": "Ts"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 117
-    }
-  },
-  {
-    "id": "pubchem:element:118",
-    "name": "Oganesson",
-    "aliases": [
-      "Og"
-    ],
-    "types": [
-      "chemical-element"
-    ],
-    "props": {
-      "promptIds": [
-        "science-03"
-      ],
-      "atomicNumber": 118,
-      "symbol": "Og"
-    },
-    "sourceIds": [
-      "pubchem:periodic-table"
-    ],
-    "familiaritySignals": {
-      "atomicNumber": 118
-    }
   },
   {
     "id": "geonames:933451",
@@ -49407,10 +46801,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Namibia",
-      "continents": [
-        "Africa"
-      ],
       "province": "Limpopo",
       "initial": "w",
       "ending": "k",
@@ -49425,7 +46815,11 @@
         "k"
       ],
       "nameLength": 8,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Namibia",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "geonames:939557",
@@ -52815,10 +50209,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "New Zealand",
-      "continents": [
-        "Oceania"
-      ],
       "province": "Western Cape",
       "initial": "w",
       "ending": "n",
@@ -52833,7 +50223,11 @@
         "o"
       ],
       "nameLength": 10,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "New Zealand",
+      "continents": [
+        "Oceania"
+      ]
     },
     "sourceIds": [
       "geonames:940882",
@@ -59092,10 +56486,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Seychelles",
-      "continents": [
-        "Africa"
-      ],
       "province": "KwaZulu-Natal",
       "initial": "v",
       "ending": "a",
@@ -59109,7 +56499,11 @@
         "a"
       ],
       "nameLength": 8,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Seychelles",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "geonames:944038",
@@ -97200,8 +94594,7 @@
     "types": [
       "city",
       "town",
-      "populated-place",
-      "capital"
+      "populated-place"
     ],
     "props": {
       "promptIds": [
@@ -97209,10 +94602,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Singapore",
-      "continents": [
-        "Asia"
-      ],
       "province": "Limpopo",
       "initial": "s",
       "ending": "e",
@@ -97235,7 +94624,7 @@
       "wikidata:Q334"
     ],
     "familiaritySignals": {
-      "population": 0,
+      "population": 6111175,
       "countryPopulation": 6111175
     }
   },
@@ -136492,10 +133881,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Canada",
-      "continents": [
-        "North America"
-      ],
       "province": "KwaZulu-Natal",
       "initial": "o",
       "ending": "a",
@@ -136506,7 +133891,11 @@
         "w"
       ],
       "nameLength": 6,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Canada",
+      "continents": [
+        "North America"
+      ]
     },
     "sourceIds": [
       "geonames:967278",
@@ -200073,10 +197462,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Lesotho",
-      "continents": [
-        "Africa"
-      ],
       "province": "",
       "initial": "m",
       "ending": "u",
@@ -200089,7 +197474,11 @@
         "u"
       ],
       "nameLength": 6,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Lesotho",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "geonames:978478",
@@ -221875,10 +219264,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Zambia",
-      "continents": [
-        "Africa"
-      ],
       "province": "KwaZulu-Natal",
       "initial": "l",
       "ending": "a",
@@ -221890,7 +219275,11 @@
         "k"
       ],
       "nameLength": 6,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Zambia",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "geonames:981318",
@@ -267759,10 +265148,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Jamaica",
-      "continents": [
-        "North America"
-      ],
       "province": "KwaZulu-Natal",
       "initial": "k",
       "ending": "n",
@@ -267776,7 +265161,11 @@
         "o"
       ],
       "nameLength": 8,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Jamaica",
+      "continents": [
+        "North America"
+      ]
     },
     "sourceIds": [
       "geonames:990861",
@@ -349838,10 +347227,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Sri Lanka",
-      "continents": [
-        "Asia"
-      ],
       "province": "Free State",
       "initial": "c",
       "ending": "o",
@@ -349853,7 +347238,11 @@
         "b"
       ],
       "nameLength": 7,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Sri Lanka",
+      "continents": [
+        "Asia"
+      ]
     },
     "sourceIds": [
       "geonames:1013038",
@@ -384054,10 +381443,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Algeria",
-      "continents": [
-        "Africa"
-      ],
       "province": "North West",
       "initial": "a",
       "ending": "s",
@@ -384071,7 +381456,11 @@
         "s"
       ],
       "nameLength": 7,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Algeria",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "geonames:1023342",
@@ -385207,10 +382596,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Yemen",
-      "continents": [
-        "Asia"
-      ],
       "province": "Free State",
       "initial": "a",
       "ending": "n",
@@ -385221,7 +382606,11 @@
         "n"
       ],
       "nameLength": 4,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Yemen",
+      "continents": [
+        "Asia"
+      ]
     },
     "sourceIds": [
       "geonames:1023648",
@@ -420155,10 +417544,6 @@
       ],
       "country": "South Africa",
       "featureCode": "PPL",
-      "capitalOf": "Zimbabwe",
-      "continents": [
-        "Africa"
-      ],
       "province": "Western Cape",
       "initial": "h",
       "ending": "e",
@@ -420169,7 +417554,11 @@
         "e"
       ],
       "nameLength": 6,
-      "wordCount": 1
+      "wordCount": 1,
+      "capitalOf": "Zimbabwe",
+      "continents": [
+        "Africa"
+      ]
     },
     "sourceIds": [
       "geonames:11467772",
@@ -431189,7 +428578,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q763"
@@ -431233,7 +428623,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q769"
@@ -431277,7 +428668,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q774"
@@ -431343,7 +428735,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q781"
@@ -431387,7 +428780,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q783"
@@ -431431,7 +428825,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q784"
@@ -431475,7 +428870,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q786"
@@ -431519,7 +428915,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q790"
@@ -431563,7 +428960,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q792"
@@ -431607,7 +429005,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q794"
@@ -431651,7 +429050,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q796"
@@ -431695,7 +429095,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q800"
@@ -431761,7 +429162,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q804"
@@ -431805,7 +429207,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q805"
@@ -431849,7 +429252,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q810"
@@ -431893,7 +429297,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q811"
@@ -431937,10 +429342,12 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q813"
+      "wikidata:Q813",
+      "finite:landlocked-countries:kyrgyzstan"
     ],
     "familiaritySignals": {
       "population": 7343064
@@ -431981,7 +429388,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q817"
@@ -432091,7 +429499,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q833"
@@ -432135,7 +429544,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q836"
@@ -432201,7 +429611,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q842"
@@ -432245,7 +429656,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q843"
@@ -432289,7 +429701,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q846"
@@ -432333,7 +429746,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q851"
@@ -432421,10 +429835,12 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q863"
+      "wikidata:Q863",
+      "finite:landlocked-countries:tajikistan"
     ],
     "familiaritySignals": {
       "population": 10786734
@@ -432465,7 +429881,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q865"
@@ -432509,7 +429926,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q869"
@@ -432553,10 +429971,12 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q874"
+      "wikidata:Q874",
+      "finite:landlocked-countries:turkmenistan"
     ],
     "familiaritySignals": {
       "population": 7618847
@@ -432597,7 +430017,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q878"
@@ -432641,7 +430062,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q881"
@@ -432685,7 +430107,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q884"
@@ -432927,7 +430350,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q945"
@@ -433125,7 +430549,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q971"
@@ -433235,7 +430660,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q986"
@@ -433279,7 +430705,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q1000"
@@ -433323,7 +430750,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q1005"
@@ -433367,7 +430795,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q1006"
@@ -433499,7 +430928,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q1014"
@@ -433697,10 +431127,12 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q1032"
+      "wikidata:Q1032",
+      "finite:landlocked-countries:niger"
     ],
     "familiaritySignals": {
       "population": 27917831
@@ -433851,7 +431283,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q1044"
@@ -433895,7 +431328,8 @@
       "continents": [
         "Africa"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q1045"
@@ -434006,7 +431440,8 @@
         "Europe",
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q15180"
@@ -434052,7 +431487,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q16957"
@@ -434096,7 +431532,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q29999"
@@ -434118,7 +431555,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q36704"
@@ -434147,28 +431585,6 @@
     ],
     "familiaritySignals": {
       "countryPopulation": 6549143
-    }
-  },
-  {
-    "id": "wikidata:Q237",
-    "name": "Vatican City",
-    "aliases": [],
-    "types": [
-      "city",
-      "capital"
-    ],
-    "props": {
-      "capitalOf": "Vatican City",
-      "continents": [
-        "Europe"
-      ],
-      "promptIds": []
-    },
-    "sourceIds": [
-      "wikidata:Q237"
-    ],
-    "familiaritySignals": {
-      "countryPopulation": 921
     }
   },
   {
@@ -434360,7 +431776,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q754"
@@ -434404,7 +431821,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q757"
@@ -434448,7 +431866,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q760"
@@ -434536,7 +431955,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q16"
@@ -434580,7 +432000,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q20"
@@ -434624,7 +432045,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q30"
@@ -434712,7 +432134,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q34"
@@ -434734,7 +432157,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q36"
@@ -434845,7 +432269,8 @@
       "continents": [
         "North America"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q96"
@@ -434955,7 +432380,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q148"
@@ -435023,7 +432449,8 @@
         "Asia",
         "Eurasia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q159"
@@ -435089,7 +432516,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q212"
@@ -435133,7 +432561,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q213"
@@ -435145,7 +432574,9 @@
   {
     "id": "wikidata:Q217",
     "name": "Moldova",
-    "aliases": [],
+    "aliases": [
+      "Republic of Moldova"
+    ],
     "types": [
       "country"
     ],
@@ -435155,10 +432586,12 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q217"
+      "wikidata:Q217",
+      "finite:landlocked-countries:moldova"
     ],
     "familiaritySignals": {
       "population": 2360527
@@ -435177,7 +432610,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q218"
@@ -435199,10 +432633,12 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q221"
+      "wikidata:Q221",
+      "finite:landlocked-countries:north-macedonia"
     ],
     "familiaritySignals": {
       "population": 1820909
@@ -435309,10 +432745,12 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q227"
+      "wikidata:Q227",
+      "finite:landlocked-countries:azerbaijan"
     ],
     "familiaritySignals": {
       "population": 10246996
@@ -435397,7 +432835,8 @@
       "continents": [
         "Europe"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q230"
@@ -435449,28 +432888,6 @@
     ],
     "familiaritySignals": {
       "countryPopulation": 20843754
-    }
-  },
-  {
-    "id": "wikidata:Q235",
-    "name": "Monaco",
-    "aliases": [],
-    "types": [
-      "city",
-      "capital"
-    ],
-    "props": {
-      "capitalOf": "Monaco",
-      "continents": [
-        "Europe"
-      ],
-      "promptIds": []
-    },
-    "sourceIds": [
-      "wikidata:Q235"
-    ],
-    "familiaritySignals": {
-      "countryPopulation": 38341
     }
   },
   {
@@ -435596,10 +433013,12 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q265"
+      "wikidata:Q265",
+      "finite:landlocked-countries:uzbekistan"
     ],
     "familiaritySignals": {
       "population": 37053428
@@ -435684,10 +433103,12 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": true
     },
     "sourceIds": [
-      "wikidata:Q399"
+      "wikidata:Q399",
+      "finite:landlocked-countries:armenia"
     ],
     "familiaritySignals": {
       "population": 3086700
@@ -435728,7 +433149,8 @@
       "continents": [
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q408"
@@ -435816,7 +433238,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q423"
@@ -435860,7 +433283,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q424"
@@ -435904,7 +433328,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q574"
@@ -435970,7 +433395,8 @@
       "continents": [
         "Asia"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q668"
@@ -436037,7 +433463,8 @@
       "continents": [
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q678"
@@ -436104,7 +433531,8 @@
         "Insular Oceania",
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q685"
@@ -436171,7 +433599,8 @@
       "continents": [
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q691"
@@ -436216,7 +433645,8 @@
         "Insular Oceania",
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q695"
@@ -436283,7 +433713,8 @@
       "continents": [
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q702"
@@ -436327,7 +433758,8 @@
       "continents": [
         "Oceania"
       ],
-      "promptIds": []
+      "promptIds": [],
+      "landlocked": false
     },
     "sourceIds": [
       "wikidata:Q709"
@@ -436423,6 +433855,4442 @@
     ],
     "familiaritySignals": {
       "countryPopulation": 933154
+    }
+  },
+  {
+    "id": "saffilion:dwarf-planet:ceres",
+    "name": "Ceres",
+    "aliases": [],
+    "types": [
+      "dwarf-planet"
+    ],
+    "props": {
+      "promptIds": [
+        "science-dwarf-planets"
+      ]
+    },
+    "sourceIds": [
+      "nasa:dwarf-planet:ceres"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "saffilion:dwarf-planet:pluto",
+    "name": "Pluto",
+    "aliases": [],
+    "types": [
+      "dwarf-planet"
+    ],
+    "props": {
+      "promptIds": [
+        "science-dwarf-planets"
+      ]
+    },
+    "sourceIds": [
+      "nasa:dwarf-planet:pluto"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "saffilion:dwarf-planet:haumea",
+    "name": "Haumea",
+    "aliases": [],
+    "types": [
+      "dwarf-planet"
+    ],
+    "props": {
+      "promptIds": [
+        "science-dwarf-planets"
+      ]
+    },
+    "sourceIds": [
+      "nasa:dwarf-planet:haumea"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "saffilion:dwarf-planet:makemake",
+    "name": "Makemake",
+    "aliases": [],
+    "types": [
+      "dwarf-planet"
+    ],
+    "props": {
+      "promptIds": [
+        "science-dwarf-planets"
+      ]
+    },
+    "sourceIds": [
+      "nasa:dwarf-planet:makemake"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "saffilion:dwarf-planet:eris",
+    "name": "Eris",
+    "aliases": [],
+    "types": [
+      "dwarf-planet"
+    ],
+    "props": {
+      "promptIds": [
+        "science-dwarf-planets"
+      ]
+    },
+    "sourceIds": [
+      "nasa:dwarf-planet:eris"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:andromeda",
+    "name": "Andromeda",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:andromeda"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:antlia",
+    "name": "Antlia",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:antlia"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:apus",
+    "name": "Apus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:apus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:aquarius",
+    "name": "Aquarius",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:aquarius"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:aquila",
+    "name": "Aquila",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:aquila"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:ara",
+    "name": "Ara",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:ara"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:aries",
+    "name": "Aries",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:aries"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:auriga",
+    "name": "Auriga",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:auriga"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:bootes",
+    "name": "Boötes",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:bootes"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:caelum",
+    "name": "Caelum",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:caelum"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:camelopardalis",
+    "name": "Camelopardalis",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:camelopardalis"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:cancer",
+    "name": "Cancer",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:cancer"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:canes-venatici",
+    "name": "Canes Venatici",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:canes-venatici"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:canis-major",
+    "name": "Canis Major",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:canis-major"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:canis-minor",
+    "name": "Canis Minor",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:canis-minor"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:capricornus",
+    "name": "Capricornus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:capricornus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:carina",
+    "name": "Carina",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:carina"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:cassiopeia",
+    "name": "Cassiopeia",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:cassiopeia"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:centaurus",
+    "name": "Centaurus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:centaurus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:cepheus",
+    "name": "Cepheus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:cepheus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:cetus",
+    "name": "Cetus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:cetus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:chamaeleon",
+    "name": "Chamaeleon",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:chamaeleon"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:circinus",
+    "name": "Circinus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:circinus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:columba",
+    "name": "Columba",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:columba"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:coma-berenices",
+    "name": "Coma Berenices",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:coma-berenices"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:corona-australis",
+    "name": "Corona Australis",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:corona-australis"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:corona-borealis",
+    "name": "Corona Borealis",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:corona-borealis"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:corvus",
+    "name": "Corvus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:corvus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:crater",
+    "name": "Crater",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:crater"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:crux",
+    "name": "Crux",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:crux"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:cygnus",
+    "name": "Cygnus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:cygnus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:delphinus",
+    "name": "Delphinus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:delphinus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:dorado",
+    "name": "Dorado",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:dorado"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:draco",
+    "name": "Draco",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:draco"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:equuleus",
+    "name": "Equuleus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:equuleus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:eridanus",
+    "name": "Eridanus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:eridanus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:fornax",
+    "name": "Fornax",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:fornax"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:gemini",
+    "name": "Gemini",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:gemini"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:grus",
+    "name": "Grus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:grus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:hercules",
+    "name": "Hercules",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:hercules"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:horologium",
+    "name": "Horologium",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:horologium"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:hydra",
+    "name": "Hydra",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:hydra"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:hydrus",
+    "name": "Hydrus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:hydrus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:indus",
+    "name": "Indus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:indus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:lacerta",
+    "name": "Lacerta",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:lacerta"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:leo",
+    "name": "Leo",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:leo"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:leo-minor",
+    "name": "Leo Minor",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:leo-minor"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:lepus",
+    "name": "Lepus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:lepus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:libra",
+    "name": "Libra",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:libra"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:lupus",
+    "name": "Lupus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:lupus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:lynx",
+    "name": "Lynx",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:lynx"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:lyra",
+    "name": "Lyra",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:lyra"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:mensa",
+    "name": "Mensa",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:mensa"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:microscopium",
+    "name": "Microscopium",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:microscopium"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:monoceros",
+    "name": "Monoceros",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:monoceros"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:musca",
+    "name": "Musca",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:musca"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:norma",
+    "name": "Norma",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:norma"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:octans",
+    "name": "Octans",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:octans"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:ophiuchus",
+    "name": "Ophiuchus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:ophiuchus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:orion",
+    "name": "Orion",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:orion"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:pavo",
+    "name": "Pavo",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:pavo"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:pegasus",
+    "name": "Pegasus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:pegasus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:perseus",
+    "name": "Perseus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:perseus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:phoenix",
+    "name": "Phoenix",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:phoenix"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:pictor",
+    "name": "Pictor",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:pictor"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:pisces",
+    "name": "Pisces",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:pisces"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:piscis-austrinus",
+    "name": "Piscis Austrinus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:piscis-austrinus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:puppis",
+    "name": "Puppis",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:puppis"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:pyxis",
+    "name": "Pyxis",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:pyxis"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:reticulum",
+    "name": "Reticulum",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:reticulum"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:sagitta",
+    "name": "Sagitta",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:sagitta"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:sagittarius",
+    "name": "Sagittarius",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:sagittarius"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:scorpius",
+    "name": "Scorpius",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:scorpius"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:sculptor",
+    "name": "Sculptor",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:sculptor"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:scutum",
+    "name": "Scutum",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:scutum"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:serpens",
+    "name": "Serpens",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:serpens"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:sextans",
+    "name": "Sextans",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:sextans"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:taurus",
+    "name": "Taurus",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:taurus"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:telescopium",
+    "name": "Telescopium",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:telescopium"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:triangulum",
+    "name": "Triangulum",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:triangulum"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:triangulum-australe",
+    "name": "Triangulum Australe",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:triangulum-australe"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:tucana",
+    "name": "Tucana",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:tucana"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:ursa-major",
+    "name": "Ursa Major",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:ursa-major"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:ursa-minor",
+    "name": "Ursa Minor",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:ursa-minor"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:vela",
+    "name": "Vela",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:vela"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:virgo",
+    "name": "Virgo",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:virgo"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:volans",
+    "name": "Volans",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:volans"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "iau:constellation:vulpecula",
+    "name": "Vulpecula",
+    "aliases": [],
+    "types": [
+      "constellation"
+    ],
+    "props": {
+      "promptIds": [
+        "science-constellations"
+      ]
+    },
+    "sourceIds": [
+      "iau:constellation:vulpecula"
+    ],
+    "familiaritySignals": {}
+  },
+  {
+    "id": "geonames:982299",
+    "name": "London",
+    "aliases": [],
+    "types": [
+      "city",
+      "town",
+      "populated-place"
+    ],
+    "props": {
+      "promptIds": [
+        "sa-02"
+      ],
+      "country": "South Africa",
+      "province": "Mpumalanga",
+      "featureCode": "PPL",
+      "initial": "l",
+      "ending": "n",
+      "letters": [
+        "l",
+        "o",
+        "n",
+        "d"
+      ],
+      "nameLength": 6,
+      "wordCount": 1
+    },
+    "sourceIds": [
+      "geonames:982299"
+    ],
+    "familiaritySignals": {
+      "population": 0
+    }
+  },
+  {
+    "id": "geonames:982300",
+    "name": "London",
+    "aliases": [],
+    "types": [
+      "city",
+      "town",
+      "populated-place"
+    ],
+    "props": {
+      "promptIds": [
+        "sa-02"
+      ],
+      "country": "South Africa",
+      "province": "Limpopo",
+      "featureCode": "PPL",
+      "initial": "l",
+      "ending": "n",
+      "letters": [
+        "l",
+        "o",
+        "n",
+        "d"
+      ],
+      "nameLength": 6,
+      "wordCount": 1
+    },
+    "sourceIds": [
+      "geonames:982300"
+    ],
+    "familiaritySignals": {
+      "population": 0
+    }
+  },
+  {
+    "id": "geonames:1019884",
+    "name": "Berlin",
+    "aliases": [],
+    "types": [
+      "city",
+      "town",
+      "populated-place"
+    ],
+    "props": {
+      "promptIds": [
+        "sa-02"
+      ],
+      "country": "South Africa",
+      "province": "Free State",
+      "featureCode": "PPL",
+      "initial": "b",
+      "ending": "n",
+      "letters": [
+        "b",
+        "e",
+        "r",
+        "l",
+        "i",
+        "n"
+      ],
+      "nameLength": 6,
+      "wordCount": 1
+    },
+    "sourceIds": [
+      "geonames:1019884"
+    ],
+    "familiaritySignals": {
+      "population": 0
+    }
+  },
+  {
+    "id": "geonames:1022856",
+    "name": "Amsterdam",
+    "aliases": [],
+    "types": [
+      "city",
+      "town",
+      "populated-place"
+    ],
+    "props": {
+      "promptIds": [
+        "sa-02"
+      ],
+      "country": "South Africa",
+      "province": "Eastern Cape",
+      "featureCode": "PPL",
+      "initial": "a",
+      "ending": "m",
+      "letters": [
+        "a",
+        "m",
+        "s",
+        "t",
+        "e",
+        "r",
+        "d"
+      ],
+      "nameLength": 9,
+      "wordCount": 1
+    },
+    "sourceIds": [
+      "geonames:1022856"
+    ],
+    "familiaritySignals": {
+      "population": 0
+    }
+  },
+  {
+    "id": "pubchem:element:1",
+    "name": "Hydrogen",
+    "aliases": [
+      "H"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 1,
+      "symbol": "H"
+    },
+    "sourceIds": [
+      "pubchem:element:1"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 1
+    }
+  },
+  {
+    "id": "pubchem:element:2",
+    "name": "Helium",
+    "aliases": [
+      "He"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 2,
+      "symbol": "He"
+    },
+    "sourceIds": [
+      "pubchem:element:2"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 2
+    }
+  },
+  {
+    "id": "pubchem:element:3",
+    "name": "Lithium",
+    "aliases": [
+      "Li"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 3,
+      "symbol": "Li"
+    },
+    "sourceIds": [
+      "pubchem:element:3"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 3
+    }
+  },
+  {
+    "id": "pubchem:element:4",
+    "name": "Beryllium",
+    "aliases": [
+      "Be"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 4,
+      "symbol": "Be"
+    },
+    "sourceIds": [
+      "pubchem:element:4"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 4
+    }
+  },
+  {
+    "id": "pubchem:element:5",
+    "name": "Boron",
+    "aliases": [
+      "B"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 5,
+      "symbol": "B"
+    },
+    "sourceIds": [
+      "pubchem:element:5"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 5
+    }
+  },
+  {
+    "id": "pubchem:element:6",
+    "name": "Carbon",
+    "aliases": [
+      "C"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 6,
+      "symbol": "C"
+    },
+    "sourceIds": [
+      "pubchem:element:6"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 6
+    }
+  },
+  {
+    "id": "pubchem:element:7",
+    "name": "Nitrogen",
+    "aliases": [
+      "N"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 7,
+      "symbol": "N"
+    },
+    "sourceIds": [
+      "pubchem:element:7"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 7
+    }
+  },
+  {
+    "id": "pubchem:element:8",
+    "name": "Oxygen",
+    "aliases": [
+      "O"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 8,
+      "symbol": "O"
+    },
+    "sourceIds": [
+      "pubchem:element:8"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 8
+    }
+  },
+  {
+    "id": "pubchem:element:9",
+    "name": "Fluorine",
+    "aliases": [
+      "F"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 9,
+      "symbol": "F"
+    },
+    "sourceIds": [
+      "pubchem:element:9"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 9
+    }
+  },
+  {
+    "id": "pubchem:element:10",
+    "name": "Neon",
+    "aliases": [
+      "Ne"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 10,
+      "symbol": "Ne"
+    },
+    "sourceIds": [
+      "pubchem:element:10"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 10
+    }
+  },
+  {
+    "id": "pubchem:element:11",
+    "name": "Sodium",
+    "aliases": [
+      "Na"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 11,
+      "symbol": "Na"
+    },
+    "sourceIds": [
+      "pubchem:element:11"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 11
+    }
+  },
+  {
+    "id": "pubchem:element:12",
+    "name": "Magnesium",
+    "aliases": [
+      "Mg"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 12,
+      "symbol": "Mg"
+    },
+    "sourceIds": [
+      "pubchem:element:12"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 12
+    }
+  },
+  {
+    "id": "pubchem:element:13",
+    "name": "Aluminum",
+    "aliases": [
+      "Al"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 13,
+      "symbol": "Al"
+    },
+    "sourceIds": [
+      "pubchem:element:13"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 13
+    }
+  },
+  {
+    "id": "pubchem:element:14",
+    "name": "Silicon",
+    "aliases": [
+      "Si"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 14,
+      "symbol": "Si"
+    },
+    "sourceIds": [
+      "pubchem:element:14"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 14
+    }
+  },
+  {
+    "id": "pubchem:element:15",
+    "name": "Phosphorus",
+    "aliases": [
+      "P"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 15,
+      "symbol": "P"
+    },
+    "sourceIds": [
+      "pubchem:element:15"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 15
+    }
+  },
+  {
+    "id": "pubchem:element:16",
+    "name": "Sulfur",
+    "aliases": [
+      "S"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 16,
+      "symbol": "S"
+    },
+    "sourceIds": [
+      "pubchem:element:16"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 16
+    }
+  },
+  {
+    "id": "pubchem:element:17",
+    "name": "Chlorine",
+    "aliases": [
+      "Cl"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 17,
+      "symbol": "Cl"
+    },
+    "sourceIds": [
+      "pubchem:element:17"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 17
+    }
+  },
+  {
+    "id": "pubchem:element:18",
+    "name": "Argon",
+    "aliases": [
+      "Ar"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 18,
+      "symbol": "Ar"
+    },
+    "sourceIds": [
+      "pubchem:element:18"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 18
+    }
+  },
+  {
+    "id": "pubchem:element:19",
+    "name": "Potassium",
+    "aliases": [
+      "K"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 19,
+      "symbol": "K"
+    },
+    "sourceIds": [
+      "pubchem:element:19"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 19
+    }
+  },
+  {
+    "id": "pubchem:element:20",
+    "name": "Calcium",
+    "aliases": [
+      "Ca"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 20,
+      "symbol": "Ca"
+    },
+    "sourceIds": [
+      "pubchem:element:20"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 20
+    }
+  },
+  {
+    "id": "pubchem:element:21",
+    "name": "Scandium",
+    "aliases": [
+      "Sc"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 21,
+      "symbol": "Sc"
+    },
+    "sourceIds": [
+      "pubchem:element:21"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 21
+    }
+  },
+  {
+    "id": "pubchem:element:22",
+    "name": "Titanium",
+    "aliases": [
+      "Ti"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 22,
+      "symbol": "Ti"
+    },
+    "sourceIds": [
+      "pubchem:element:22"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 22
+    }
+  },
+  {
+    "id": "pubchem:element:23",
+    "name": "Vanadium",
+    "aliases": [
+      "V"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 23,
+      "symbol": "V"
+    },
+    "sourceIds": [
+      "pubchem:element:23"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 23
+    }
+  },
+  {
+    "id": "pubchem:element:24",
+    "name": "Chromium",
+    "aliases": [
+      "Cr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 24,
+      "symbol": "Cr"
+    },
+    "sourceIds": [
+      "pubchem:element:24"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 24
+    }
+  },
+  {
+    "id": "pubchem:element:25",
+    "name": "Manganese",
+    "aliases": [
+      "Mn"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 25,
+      "symbol": "Mn"
+    },
+    "sourceIds": [
+      "pubchem:element:25"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 25
+    }
+  },
+  {
+    "id": "pubchem:element:26",
+    "name": "Iron",
+    "aliases": [
+      "Fe"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 26,
+      "symbol": "Fe"
+    },
+    "sourceIds": [
+      "pubchem:element:26"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 26
+    }
+  },
+  {
+    "id": "pubchem:element:27",
+    "name": "Cobalt",
+    "aliases": [
+      "Co"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 27,
+      "symbol": "Co"
+    },
+    "sourceIds": [
+      "pubchem:element:27"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 27
+    }
+  },
+  {
+    "id": "pubchem:element:28",
+    "name": "Nickel",
+    "aliases": [
+      "Ni"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 28,
+      "symbol": "Ni"
+    },
+    "sourceIds": [
+      "pubchem:element:28"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 28
+    }
+  },
+  {
+    "id": "pubchem:element:29",
+    "name": "Copper",
+    "aliases": [
+      "Cu"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 29,
+      "symbol": "Cu"
+    },
+    "sourceIds": [
+      "pubchem:element:29"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 29
+    }
+  },
+  {
+    "id": "pubchem:element:30",
+    "name": "Zinc",
+    "aliases": [
+      "Zn"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 30,
+      "symbol": "Zn"
+    },
+    "sourceIds": [
+      "pubchem:element:30"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 30
+    }
+  },
+  {
+    "id": "pubchem:element:31",
+    "name": "Gallium",
+    "aliases": [
+      "Ga"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 31,
+      "symbol": "Ga"
+    },
+    "sourceIds": [
+      "pubchem:element:31"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 31
+    }
+  },
+  {
+    "id": "pubchem:element:32",
+    "name": "Germanium",
+    "aliases": [
+      "Ge"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 32,
+      "symbol": "Ge"
+    },
+    "sourceIds": [
+      "pubchem:element:32"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 32
+    }
+  },
+  {
+    "id": "pubchem:element:33",
+    "name": "Arsenic",
+    "aliases": [
+      "As"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 33,
+      "symbol": "As"
+    },
+    "sourceIds": [
+      "pubchem:element:33"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 33
+    }
+  },
+  {
+    "id": "pubchem:element:34",
+    "name": "Selenium",
+    "aliases": [
+      "Se"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 34,
+      "symbol": "Se"
+    },
+    "sourceIds": [
+      "pubchem:element:34"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 34
+    }
+  },
+  {
+    "id": "pubchem:element:35",
+    "name": "Bromine",
+    "aliases": [
+      "Br"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 35,
+      "symbol": "Br"
+    },
+    "sourceIds": [
+      "pubchem:element:35"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 35
+    }
+  },
+  {
+    "id": "pubchem:element:36",
+    "name": "Krypton",
+    "aliases": [
+      "Kr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 36,
+      "symbol": "Kr"
+    },
+    "sourceIds": [
+      "pubchem:element:36"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 36
+    }
+  },
+  {
+    "id": "pubchem:element:37",
+    "name": "Rubidium",
+    "aliases": [
+      "Rb"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 37,
+      "symbol": "Rb"
+    },
+    "sourceIds": [
+      "pubchem:element:37"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 37
+    }
+  },
+  {
+    "id": "pubchem:element:38",
+    "name": "Strontium",
+    "aliases": [
+      "Sr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 38,
+      "symbol": "Sr"
+    },
+    "sourceIds": [
+      "pubchem:element:38"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 38
+    }
+  },
+  {
+    "id": "pubchem:element:39",
+    "name": "Yttrium",
+    "aliases": [
+      "Y"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 39,
+      "symbol": "Y"
+    },
+    "sourceIds": [
+      "pubchem:element:39"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 39
+    }
+  },
+  {
+    "id": "pubchem:element:40",
+    "name": "Zirconium",
+    "aliases": [
+      "Zr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 40,
+      "symbol": "Zr"
+    },
+    "sourceIds": [
+      "pubchem:element:40"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 40
+    }
+  },
+  {
+    "id": "pubchem:element:41",
+    "name": "Niobium",
+    "aliases": [
+      "Nb"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 41,
+      "symbol": "Nb"
+    },
+    "sourceIds": [
+      "pubchem:element:41"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 41
+    }
+  },
+  {
+    "id": "pubchem:element:42",
+    "name": "Molybdenum",
+    "aliases": [
+      "Mo"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 42,
+      "symbol": "Mo"
+    },
+    "sourceIds": [
+      "pubchem:element:42"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 42
+    }
+  },
+  {
+    "id": "pubchem:element:43",
+    "name": "Technetium",
+    "aliases": [
+      "Tc"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 43,
+      "symbol": "Tc"
+    },
+    "sourceIds": [
+      "pubchem:element:43"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 43
+    }
+  },
+  {
+    "id": "pubchem:element:44",
+    "name": "Ruthenium",
+    "aliases": [
+      "Ru"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 44,
+      "symbol": "Ru"
+    },
+    "sourceIds": [
+      "pubchem:element:44"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 44
+    }
+  },
+  {
+    "id": "pubchem:element:45",
+    "name": "Rhodium",
+    "aliases": [
+      "Rh"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 45,
+      "symbol": "Rh"
+    },
+    "sourceIds": [
+      "pubchem:element:45"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 45
+    }
+  },
+  {
+    "id": "pubchem:element:46",
+    "name": "Palladium",
+    "aliases": [
+      "Pd"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 46,
+      "symbol": "Pd"
+    },
+    "sourceIds": [
+      "pubchem:element:46"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 46
+    }
+  },
+  {
+    "id": "pubchem:element:47",
+    "name": "Silver",
+    "aliases": [
+      "Ag"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 47,
+      "symbol": "Ag"
+    },
+    "sourceIds": [
+      "pubchem:element:47"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 47
+    }
+  },
+  {
+    "id": "pubchem:element:48",
+    "name": "Cadmium",
+    "aliases": [
+      "Cd"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 48,
+      "symbol": "Cd"
+    },
+    "sourceIds": [
+      "pubchem:element:48"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 48
+    }
+  },
+  {
+    "id": "pubchem:element:49",
+    "name": "Indium",
+    "aliases": [
+      "In"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 49,
+      "symbol": "In"
+    },
+    "sourceIds": [
+      "pubchem:element:49"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 49
+    }
+  },
+  {
+    "id": "pubchem:element:50",
+    "name": "Tin",
+    "aliases": [
+      "Sn"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 50,
+      "symbol": "Sn"
+    },
+    "sourceIds": [
+      "pubchem:element:50"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 50
+    }
+  },
+  {
+    "id": "pubchem:element:51",
+    "name": "Antimony",
+    "aliases": [
+      "Sb"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 51,
+      "symbol": "Sb"
+    },
+    "sourceIds": [
+      "pubchem:element:51"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 51
+    }
+  },
+  {
+    "id": "pubchem:element:52",
+    "name": "Tellurium",
+    "aliases": [
+      "Te"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 52,
+      "symbol": "Te"
+    },
+    "sourceIds": [
+      "pubchem:element:52"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 52
+    }
+  },
+  {
+    "id": "pubchem:element:53",
+    "name": "Iodine",
+    "aliases": [
+      "I"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 53,
+      "symbol": "I"
+    },
+    "sourceIds": [
+      "pubchem:element:53"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 53
+    }
+  },
+  {
+    "id": "pubchem:element:54",
+    "name": "Xenon",
+    "aliases": [
+      "Xe"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 54,
+      "symbol": "Xe"
+    },
+    "sourceIds": [
+      "pubchem:element:54"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 54
+    }
+  },
+  {
+    "id": "pubchem:element:55",
+    "name": "Cesium",
+    "aliases": [
+      "Cs"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 55,
+      "symbol": "Cs"
+    },
+    "sourceIds": [
+      "pubchem:element:55"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 55
+    }
+  },
+  {
+    "id": "pubchem:element:56",
+    "name": "Barium",
+    "aliases": [
+      "Ba"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 56,
+      "symbol": "Ba"
+    },
+    "sourceIds": [
+      "pubchem:element:56"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 56
+    }
+  },
+  {
+    "id": "pubchem:element:57",
+    "name": "Lanthanum",
+    "aliases": [
+      "La"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 57,
+      "symbol": "La"
+    },
+    "sourceIds": [
+      "pubchem:element:57"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 57
+    }
+  },
+  {
+    "id": "pubchem:element:58",
+    "name": "Cerium",
+    "aliases": [
+      "Ce"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 58,
+      "symbol": "Ce"
+    },
+    "sourceIds": [
+      "pubchem:element:58"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 58
+    }
+  },
+  {
+    "id": "pubchem:element:59",
+    "name": "Praseodymium",
+    "aliases": [
+      "Pr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 59,
+      "symbol": "Pr"
+    },
+    "sourceIds": [
+      "pubchem:element:59"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 59
+    }
+  },
+  {
+    "id": "pubchem:element:60",
+    "name": "Neodymium",
+    "aliases": [
+      "Nd"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 60,
+      "symbol": "Nd"
+    },
+    "sourceIds": [
+      "pubchem:element:60"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 60
+    }
+  },
+  {
+    "id": "pubchem:element:61",
+    "name": "Promethium",
+    "aliases": [
+      "Pm"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 61,
+      "symbol": "Pm"
+    },
+    "sourceIds": [
+      "pubchem:element:61"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 61
+    }
+  },
+  {
+    "id": "pubchem:element:62",
+    "name": "Samarium",
+    "aliases": [
+      "Sm"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 62,
+      "symbol": "Sm"
+    },
+    "sourceIds": [
+      "pubchem:element:62"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 62
+    }
+  },
+  {
+    "id": "pubchem:element:63",
+    "name": "Europium",
+    "aliases": [
+      "Eu"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 63,
+      "symbol": "Eu"
+    },
+    "sourceIds": [
+      "pubchem:element:63"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 63
+    }
+  },
+  {
+    "id": "pubchem:element:64",
+    "name": "Gadolinium",
+    "aliases": [
+      "Gd"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 64,
+      "symbol": "Gd"
+    },
+    "sourceIds": [
+      "pubchem:element:64"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 64
+    }
+  },
+  {
+    "id": "pubchem:element:65",
+    "name": "Terbium",
+    "aliases": [
+      "Tb"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 65,
+      "symbol": "Tb"
+    },
+    "sourceIds": [
+      "pubchem:element:65"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 65
+    }
+  },
+  {
+    "id": "pubchem:element:66",
+    "name": "Dysprosium",
+    "aliases": [
+      "Dy"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 66,
+      "symbol": "Dy"
+    },
+    "sourceIds": [
+      "pubchem:element:66"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 66
+    }
+  },
+  {
+    "id": "pubchem:element:67",
+    "name": "Holmium",
+    "aliases": [
+      "Ho"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 67,
+      "symbol": "Ho"
+    },
+    "sourceIds": [
+      "pubchem:element:67"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 67
+    }
+  },
+  {
+    "id": "pubchem:element:68",
+    "name": "Erbium",
+    "aliases": [
+      "Er"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 68,
+      "symbol": "Er"
+    },
+    "sourceIds": [
+      "pubchem:element:68"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 68
+    }
+  },
+  {
+    "id": "pubchem:element:69",
+    "name": "Thulium",
+    "aliases": [
+      "Tm"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 69,
+      "symbol": "Tm"
+    },
+    "sourceIds": [
+      "pubchem:element:69"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 69
+    }
+  },
+  {
+    "id": "pubchem:element:70",
+    "name": "Ytterbium",
+    "aliases": [
+      "Yb"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 70,
+      "symbol": "Yb"
+    },
+    "sourceIds": [
+      "pubchem:element:70"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 70
+    }
+  },
+  {
+    "id": "pubchem:element:71",
+    "name": "Lutetium",
+    "aliases": [
+      "Lu"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 71,
+      "symbol": "Lu"
+    },
+    "sourceIds": [
+      "pubchem:element:71"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 71
+    }
+  },
+  {
+    "id": "pubchem:element:72",
+    "name": "Hafnium",
+    "aliases": [
+      "Hf"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 72,
+      "symbol": "Hf"
+    },
+    "sourceIds": [
+      "pubchem:element:72"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 72
+    }
+  },
+  {
+    "id": "pubchem:element:73",
+    "name": "Tantalum",
+    "aliases": [
+      "Ta"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 73,
+      "symbol": "Ta"
+    },
+    "sourceIds": [
+      "pubchem:element:73"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 73
+    }
+  },
+  {
+    "id": "pubchem:element:74",
+    "name": "Tungsten",
+    "aliases": [
+      "W"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 74,
+      "symbol": "W"
+    },
+    "sourceIds": [
+      "pubchem:element:74"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 74
+    }
+  },
+  {
+    "id": "pubchem:element:75",
+    "name": "Rhenium",
+    "aliases": [
+      "Re"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 75,
+      "symbol": "Re"
+    },
+    "sourceIds": [
+      "pubchem:element:75"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 75
+    }
+  },
+  {
+    "id": "pubchem:element:76",
+    "name": "Osmium",
+    "aliases": [
+      "Os"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 76,
+      "symbol": "Os"
+    },
+    "sourceIds": [
+      "pubchem:element:76"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 76
+    }
+  },
+  {
+    "id": "pubchem:element:77",
+    "name": "Iridium",
+    "aliases": [
+      "Ir"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 77,
+      "symbol": "Ir"
+    },
+    "sourceIds": [
+      "pubchem:element:77"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 77
+    }
+  },
+  {
+    "id": "pubchem:element:78",
+    "name": "Platinum",
+    "aliases": [
+      "Pt"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 78,
+      "symbol": "Pt"
+    },
+    "sourceIds": [
+      "pubchem:element:78"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 78
+    }
+  },
+  {
+    "id": "pubchem:element:79",
+    "name": "Gold",
+    "aliases": [
+      "Au"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 79,
+      "symbol": "Au"
+    },
+    "sourceIds": [
+      "pubchem:element:79"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 79
+    }
+  },
+  {
+    "id": "pubchem:element:80",
+    "name": "Mercury",
+    "aliases": [
+      "Hg"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 80,
+      "symbol": "Hg"
+    },
+    "sourceIds": [
+      "pubchem:element:80"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 80
+    }
+  },
+  {
+    "id": "pubchem:element:81",
+    "name": "Thallium",
+    "aliases": [
+      "Tl"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 81,
+      "symbol": "Tl"
+    },
+    "sourceIds": [
+      "pubchem:element:81"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 81
+    }
+  },
+  {
+    "id": "pubchem:element:82",
+    "name": "Lead",
+    "aliases": [
+      "Pb"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 82,
+      "symbol": "Pb"
+    },
+    "sourceIds": [
+      "pubchem:element:82"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 82
+    }
+  },
+  {
+    "id": "pubchem:element:83",
+    "name": "Bismuth",
+    "aliases": [
+      "Bi"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 83,
+      "symbol": "Bi"
+    },
+    "sourceIds": [
+      "pubchem:element:83"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 83
+    }
+  },
+  {
+    "id": "pubchem:element:84",
+    "name": "Polonium",
+    "aliases": [
+      "Po"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 84,
+      "symbol": "Po"
+    },
+    "sourceIds": [
+      "pubchem:element:84"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 84
+    }
+  },
+  {
+    "id": "pubchem:element:85",
+    "name": "Astatine",
+    "aliases": [
+      "At"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 85,
+      "symbol": "At"
+    },
+    "sourceIds": [
+      "pubchem:element:85"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 85
+    }
+  },
+  {
+    "id": "pubchem:element:86",
+    "name": "Radon",
+    "aliases": [
+      "Rn"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 86,
+      "symbol": "Rn"
+    },
+    "sourceIds": [
+      "pubchem:element:86"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 86
+    }
+  },
+  {
+    "id": "pubchem:element:87",
+    "name": "Francium",
+    "aliases": [
+      "Fr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 87,
+      "symbol": "Fr"
+    },
+    "sourceIds": [
+      "pubchem:element:87"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 87
+    }
+  },
+  {
+    "id": "pubchem:element:88",
+    "name": "Radium",
+    "aliases": [
+      "Ra"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 88,
+      "symbol": "Ra"
+    },
+    "sourceIds": [
+      "pubchem:element:88"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 88
+    }
+  },
+  {
+    "id": "pubchem:element:89",
+    "name": "Actinium",
+    "aliases": [
+      "Ac"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 89,
+      "symbol": "Ac"
+    },
+    "sourceIds": [
+      "pubchem:element:89"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 89
+    }
+  },
+  {
+    "id": "pubchem:element:90",
+    "name": "Thorium",
+    "aliases": [
+      "Th"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 90,
+      "symbol": "Th"
+    },
+    "sourceIds": [
+      "pubchem:element:90"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 90
+    }
+  },
+  {
+    "id": "pubchem:element:91",
+    "name": "Protactinium",
+    "aliases": [
+      "Pa"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 91,
+      "symbol": "Pa"
+    },
+    "sourceIds": [
+      "pubchem:element:91"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 91
+    }
+  },
+  {
+    "id": "pubchem:element:92",
+    "name": "Uranium",
+    "aliases": [
+      "U"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 92,
+      "symbol": "U"
+    },
+    "sourceIds": [
+      "pubchem:element:92"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 92
+    }
+  },
+  {
+    "id": "pubchem:element:93",
+    "name": "Neptunium",
+    "aliases": [
+      "Np"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 93,
+      "symbol": "Np"
+    },
+    "sourceIds": [
+      "pubchem:element:93"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 93
+    }
+  },
+  {
+    "id": "pubchem:element:94",
+    "name": "Plutonium",
+    "aliases": [
+      "Pu"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 94,
+      "symbol": "Pu"
+    },
+    "sourceIds": [
+      "pubchem:element:94"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 94
+    }
+  },
+  {
+    "id": "pubchem:element:95",
+    "name": "Americium",
+    "aliases": [
+      "Am"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 95,
+      "symbol": "Am"
+    },
+    "sourceIds": [
+      "pubchem:element:95"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 95
+    }
+  },
+  {
+    "id": "pubchem:element:96",
+    "name": "Curium",
+    "aliases": [
+      "Cm"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 96,
+      "symbol": "Cm"
+    },
+    "sourceIds": [
+      "pubchem:element:96"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 96
+    }
+  },
+  {
+    "id": "pubchem:element:97",
+    "name": "Berkelium",
+    "aliases": [
+      "Bk"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 97,
+      "symbol": "Bk"
+    },
+    "sourceIds": [
+      "pubchem:element:97"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 97
+    }
+  },
+  {
+    "id": "pubchem:element:98",
+    "name": "Californium",
+    "aliases": [
+      "Cf"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 98,
+      "symbol": "Cf"
+    },
+    "sourceIds": [
+      "pubchem:element:98"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 98
+    }
+  },
+  {
+    "id": "pubchem:element:99",
+    "name": "Einsteinium",
+    "aliases": [
+      "Es"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 99,
+      "symbol": "Es"
+    },
+    "sourceIds": [
+      "pubchem:element:99"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 99
+    }
+  },
+  {
+    "id": "pubchem:element:100",
+    "name": "Fermium",
+    "aliases": [
+      "Fm"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 100,
+      "symbol": "Fm"
+    },
+    "sourceIds": [
+      "pubchem:element:100"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 100
+    }
+  },
+  {
+    "id": "pubchem:element:101",
+    "name": "Mendelevium",
+    "aliases": [
+      "Md"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 101,
+      "symbol": "Md"
+    },
+    "sourceIds": [
+      "pubchem:element:101"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 101
+    }
+  },
+  {
+    "id": "pubchem:element:102",
+    "name": "Nobelium",
+    "aliases": [
+      "No"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 102,
+      "symbol": "No"
+    },
+    "sourceIds": [
+      "pubchem:element:102"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 102
+    }
+  },
+  {
+    "id": "pubchem:element:103",
+    "name": "Lawrencium",
+    "aliases": [
+      "Lr"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 103,
+      "symbol": "Lr"
+    },
+    "sourceIds": [
+      "pubchem:element:103"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 103
+    }
+  },
+  {
+    "id": "pubchem:element:104",
+    "name": "Rutherfordium",
+    "aliases": [
+      "Rf"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 104,
+      "symbol": "Rf"
+    },
+    "sourceIds": [
+      "pubchem:element:104"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 104
+    }
+  },
+  {
+    "id": "pubchem:element:105",
+    "name": "Dubnium",
+    "aliases": [
+      "Db"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 105,
+      "symbol": "Db"
+    },
+    "sourceIds": [
+      "pubchem:element:105"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 105
+    }
+  },
+  {
+    "id": "pubchem:element:106",
+    "name": "Seaborgium",
+    "aliases": [
+      "Sg"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 106,
+      "symbol": "Sg"
+    },
+    "sourceIds": [
+      "pubchem:element:106"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 106
+    }
+  },
+  {
+    "id": "pubchem:element:107",
+    "name": "Bohrium",
+    "aliases": [
+      "Bh"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 107,
+      "symbol": "Bh"
+    },
+    "sourceIds": [
+      "pubchem:element:107"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 107
+    }
+  },
+  {
+    "id": "pubchem:element:108",
+    "name": "Hassium",
+    "aliases": [
+      "Hs"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 108,
+      "symbol": "Hs"
+    },
+    "sourceIds": [
+      "pubchem:element:108"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 108
+    }
+  },
+  {
+    "id": "pubchem:element:109",
+    "name": "Meitnerium",
+    "aliases": [
+      "Mt"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 109,
+      "symbol": "Mt"
+    },
+    "sourceIds": [
+      "pubchem:element:109"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 109
+    }
+  },
+  {
+    "id": "pubchem:element:110",
+    "name": "Darmstadtium",
+    "aliases": [
+      "Ds"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 110,
+      "symbol": "Ds"
+    },
+    "sourceIds": [
+      "pubchem:element:110"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 110
+    }
+  },
+  {
+    "id": "pubchem:element:111",
+    "name": "Roentgenium",
+    "aliases": [
+      "Rg"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 111,
+      "symbol": "Rg"
+    },
+    "sourceIds": [
+      "pubchem:element:111"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 111
+    }
+  },
+  {
+    "id": "pubchem:element:112",
+    "name": "Copernicium",
+    "aliases": [
+      "Cn"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 112,
+      "symbol": "Cn"
+    },
+    "sourceIds": [
+      "pubchem:element:112"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 112
+    }
+  },
+  {
+    "id": "pubchem:element:113",
+    "name": "Nihonium",
+    "aliases": [
+      "Nh"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 113,
+      "symbol": "Nh"
+    },
+    "sourceIds": [
+      "pubchem:element:113"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 113
+    }
+  },
+  {
+    "id": "pubchem:element:114",
+    "name": "Flerovium",
+    "aliases": [
+      "Fl"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 114,
+      "symbol": "Fl"
+    },
+    "sourceIds": [
+      "pubchem:element:114"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 114
+    }
+  },
+  {
+    "id": "pubchem:element:115",
+    "name": "Moscovium",
+    "aliases": [
+      "Mc"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 115,
+      "symbol": "Mc"
+    },
+    "sourceIds": [
+      "pubchem:element:115"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 115
+    }
+  },
+  {
+    "id": "pubchem:element:116",
+    "name": "Livermorium",
+    "aliases": [
+      "Lv"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 116,
+      "symbol": "Lv"
+    },
+    "sourceIds": [
+      "pubchem:element:116"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 116
+    }
+  },
+  {
+    "id": "pubchem:element:117",
+    "name": "Tennessine",
+    "aliases": [
+      "Ts"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 117,
+      "symbol": "Ts"
+    },
+    "sourceIds": [
+      "pubchem:element:117"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 117
+    }
+  },
+  {
+    "id": "pubchem:element:118",
+    "name": "Oganesson",
+    "aliases": [
+      "Og"
+    ],
+    "types": [
+      "chemical-element"
+    ],
+    "props": {
+      "promptIds": [
+        "science-03"
+      ],
+      "atomicNumber": 118,
+      "symbol": "Og"
+    },
+    "sourceIds": [
+      "pubchem:element:118"
+    ],
+    "familiaritySignals": {
+      "atomicNumber": 118
     }
   }
 ]

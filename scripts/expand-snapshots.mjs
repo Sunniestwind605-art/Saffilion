@@ -1,23 +1,62 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { matchesPredicate, normalize } from './lib/data-utils.mjs';
+import { constellations, coreFiniteSpecs, dwarfPlanets, fixtureAliases, landlockedCountries, officialSouthAfricanLanguages } from './lib/finite-fixtures.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const load = async path => JSON.parse(await readFile(resolve(root, path), 'utf8'));
 const entities = await load('data/curated/entities.json');
 const prompts = await load('data/curated/prompts.json');
 const rarity = await load('data/overrides/rarity.json');
-const byName = new Map();
-for (const entity of entities) for (const type of entity.types) for (const name of [entity.name, ...entity.aliases]) byName.set(type + '|' + normalize(name), entity);
+// Remove a legacy partial import that reused one non-unique source ID for every
+// element. The authoritative PubChem loop below enriches the 118 stable curated
+// element entities instead.
+for (let index = entities.length - 1; index >= 0; index--) if (entities[index].types.includes('chemical-element')) entities.splice(index, 1);
+// Unmix South African places that older name-only logic combined with a capital
+// or country having the same display name (for example Singapore).
+for (const entity of entities.filter(item => item.types.includes('populated-place') && item.types.includes('capital'))) {
+  entity.types = entity.types.filter(type => !['capital', 'country'].includes(type));
+  for (const property of ['capitalOf', 'continents', 'sovereign', 'landlocked', 'iso2']) delete entity.props[property];
+}
+const countryCanonical = new Map();
+for (let index = 0; index < entities.length; index++) {
+  const entity = entities[index];
+  if (!entity.types.includes('country')) continue;
+  const key = normalize(entity.name);
+  const prior = countryCanonical.get(key);
+  if (!prior) { countryCanonical.set(key, entity); continue; }
+  prior.aliases = [...new Set([...prior.aliases, ...entity.aliases])];
+  prior.types = [...new Set([...prior.types, ...entity.types])];
+  prior.sourceIds = [...new Set([...prior.sourceIds, ...entity.sourceIds])];
+  prior.props = { ...entity.props, ...prior.props, promptIds: [...new Set([...(prior.props.promptIds ?? []), ...(entity.props.promptIds ?? [])])] };
+  entities.splice(index--, 1);
+}
+const bySourceId = new Map();
+const byIdentity = new Map();
+const identityKeys = entity => {
+  const name = normalize(entity.name);
+  if (entity.types.includes('country')) return ['country|' + name];
+  if (entity.types.includes('chemical-element')) return ['chemical-element|' + name];
+  if (entity.types.includes('province')) return ['province|' + name];
+  if (entity.types.includes('language')) return ['language|' + name];
+  if (entity.types.includes('capital')) return ['capital|' + normalize(entity.props.capitalOf ?? '') + '|' + name];
+  // Populated places are source-ID-only: names, countries and even regions can
+  // collide, and coordinates/cross-references require review before sameAs.
+  return [];
+};
+const indexEntity = entity => {
+  for (const sourceId of entity.sourceIds) bySourceId.set(sourceId, entity);
+  for (const key of identityKeys(entity)) if (!byIdentity.has(key)) byIdentity.set(key, entity);
+};
+for (const entity of entities) indexEntity(entity);
 
 function add(record, promptId, tier) {
-  const key = record.types[0] + '|' + normalize(record.name);
-  const withoutArticle = normalize(record.name).replace(/^the /, '');
-  let entity = byName.get(key) ?? byName.get(record.types[0] + '|' + withoutArticle);
+  const identityMatch = identityKeys(record).map(key => byIdentity.get(key)).find(Boolean);
+  let entity = identityMatch ?? record.sourceIds.map(sourceId => bySourceId.get(sourceId)).find(Boolean);
   if (!entity) {
     entity = record;
     entities.push(entity);
-    for (const type of entity.types) byName.set(type + '|' + normalize(entity.name), entity);
+    indexEntity(entity);
   } else {
     entity.aliases = [...new Set([...entity.aliases, ...record.aliases])];
     entity.types = [...new Set([...entity.types, ...record.types])];
@@ -32,13 +71,25 @@ function add(record, promptId, tier) {
     };
     if (keepIncomingPlace) entity.familiaritySignals = { ...entity.familiaritySignals, ...record.familiaritySignals };
   }
-  for (const type of entity.types) for (const name of [entity.name, ...entity.aliases]) byName.set(type + '|' + normalize(name), entity);
+  indexEntity(entity);
   if (promptId) {
     rarity[promptId] ??= {};
     rarity[promptId][entity.id] ??= { tier, source: 'provisional' };
   }
   return entity;
 }
+
+// Repair legacy name-only merges. A same display name is not evidence that two
+// real-world places are the same entity.
+for (const name of ['London', 'Berlin', 'Amsterdam']) {
+  const international = entities.find(entity => normalize(entity.name) === normalize(name) && entity.types.includes('capital'));
+  if (!international) continue;
+  international.types = international.types.filter(type => !['town', 'populated-place'].includes(type));
+  international.sourceIds = international.sourceIds.filter(sourceId => !sourceId.startsWith('geonames:'));
+  for (const property of ['country', 'province', 'featureCode', 'initial', 'ending', 'letters', 'nameLength', 'wordCount']) delete international.props[property];
+  international.props.promptIds = (international.props.promptIds ?? []).filter(id => id !== 'sa-02');
+}
+bySourceId.clear(); byIdentity.clear(); for (const entity of entities) indexEntity(entity);
 
 const countryInfo = new Map();
 for (const line of (await readFile(resolve(root, 'data/sources/geonames/countryInfo.txt'), 'utf8')).split(/\r?\n/)) {
@@ -64,7 +115,7 @@ for (const country of countries.values()) {
     name: country.name,
     aliases: [],
     types: ['country'],
-    props: { sovereign: true, iso2: country.iso2, continents: [...country.continents] },
+    props: { sovereign: true, landlocked: landlockedCountries.some(name => normalize(name) === normalize(country.name)), iso2: country.iso2, continents: [...country.continents] },
     sourceIds: ['wikidata:' + country.id],
     familiaritySignals: { population: signals.population },
   }, null, countryTier);
@@ -79,6 +130,19 @@ for (const country of countries.values()) {
   }, null, countryTier);
 }
 
+// Ensure authoritative finite members exist even when a source snapshot uses a
+// formal name or omits a microstate.
+for (const name of landlockedCountries) {
+  const aliases = fixtureAliases[name] ?? [];
+  const entity = add({
+    id: 'saffilion:country:' + normalize(name).replace(/ /g, '-'), name, aliases, types: ['country'],
+    props: { sovereign: true, landlocked: true }, sourceIds: ['finite:landlocked-countries:' + normalize(name).replace(/ /g, '-')],
+    familiaritySignals: {},
+  }, null, 'Quartz');
+  entity.props.sovereign = true; entity.props.landlocked = true;
+  entity.aliases = [...new Set([...entity.aliases, ...aliases])];
+}
+
 const periodic = await load('data/sources/pubchem/periodic-table.json');
 for (const row of periodic.Table.Row) {
   const [atomicNumber, symbol, name] = row.Cell;
@@ -90,10 +154,20 @@ for (const row of periodic.Table.Row) {
     aliases: [symbol],
     types: ['chemical-element'],
     props: { promptIds: ['science-03'], atomicNumber: number, symbol },
-    sourceIds: ['pubchem:periodic-table'],
+    sourceIds: ['pubchem:element:' + atomicNumber],
     familiaritySignals: { atomicNumber: number },
   }, 'science-03', tier);
 }
+
+for (const name of dwarfPlanets) add({
+  id: 'saffilion:dwarf-planet:' + normalize(name), name, aliases: [], types: ['dwarf-planet'],
+  props: {}, sourceIds: ['nasa:dwarf-planet:' + normalize(name)], familiaritySignals: {},
+}, 'science-dwarf-planets', name === 'Pluto' || name === 'Ceres' ? 'Pebble' : 'Sapphire');
+
+for (const name of constellations) add({
+  id: 'iau:constellation:' + normalize(name).replace(/ /g, '-'), name, aliases: [], types: ['constellation'],
+  props: {}, sourceIds: ['iau:constellation:' + normalize(name).replace(/ /g, '-')], familiaritySignals: {},
+}, 'science-constellations', ['Orion', 'Scorpius', 'Taurus', 'Gemini'].includes(name) ? 'Pebble' : 'Quartz');
 
 const allowedPlaceCodes = new Set(['PPL', 'PPLA', 'PPLA2', 'PPLA3', 'PPLC']);
 const admin1Names = new Map();
@@ -149,9 +223,22 @@ for (const prompt of prompts) {
   if (prompt.id === 'geo-02') prompt.where = { all: [{ op: 'type', value: 'country' }, { op: 'eq', property: 'sovereign', value: true }, { op: 'includes', property: 'continents', value: 'South America' }] };
   if (prompt.id === 'geo-03') prompt.where = { all: [{ op: 'type', value: 'country' }, { op: 'eq', property: 'sovereign', value: true }, { op: 'startsWith', property: 'name', value: 'B' }] };
   if (prompt.id === 'geo-04') prompt.where = { all: [{ op: 'type', value: 'capital' }, { op: 'includes', property: 'continents', value: 'Europe' }] };
+  if (prompt.id === 'geo-07') {
+    prompt.text = 'Name a landlocked sovereign country.';
+    prompt.where = { all: [{ op: 'type', value: 'country' }, { op: 'eq', property: 'sovereign', value: true }, { op: 'eq', property: 'landlocked', value: true }] };
+    prompt.finiteSetId = 'landlocked-countries';
+  }
 }
 
-const officialLanguages = new Set(['english','isizulu','isixhosa','afrikaans','sepedi','setswana','sesotho','tshivenda','siswati','isindebele','xitsonga','south african sign language']);
+const ensurePrompt = record => {
+  const index = prompts.findIndex(prompt => prompt.id === record.id);
+  if (index >= 0) prompts[index] = { ...prompts[index], ...record };
+  else prompts.push(record);
+};
+ensurePrompt({ id: 'science-dwarf-planets', text: 'Name an officially recognised dwarf planet in our solar system.', category: 'Science & Space', difficulty: 'challenging', mode: 'specialist', coverage: 'finite-set', target: null, where: { op: 'type', value: 'dwarf-planet' }, semanticFamily: 'science-space', questionType: 'finite-specialist', finiteSetId: 'dwarf-planets', sourceIds: ['nasa:dwarf-planets'] });
+ensurePrompt({ id: 'science-constellations', text: 'Name an IAU constellation.', category: 'Science & Space', difficulty: 'medium', mode: 'specialist', coverage: 'finite-set', target: null, where: { op: 'type', value: 'constellation' }, semanticFamily: 'science-space', questionType: 'finite-specialist', finiteSetId: 'iau-constellations', sourceIds: ['iau:constellations'] });
+
+const officialLanguages = new Set(officialSouthAfricanLanguages.map(normalize));
 for (const entity of entities.filter(item => item.types.includes('language'))) {
   const accepted = officialLanguages.has(normalize(entity.name));
   if (accepted) entity.props.officialIn = ['South Africa'];
@@ -161,7 +248,31 @@ for (const entity of entities.filter(item => item.types.includes('language'))) {
     entity.aliases = [...new Set(entity.aliases)].filter(alias => normalize(alias) !== normalize(entity.name));
     entity.props.officialIn = ['South Africa'];
   }
+  if (normalize(entity.name) === 'south african sign language') entity.aliases = [...new Set([...entity.aliases, 'SASL'])];
 }
+
+for (const name of officialSouthAfricanLanguages) {
+  const entity = add({ id: 'saffilion:language:' + normalize(name).replace(/ /g, '-'), name, aliases: fixtureAliases[name] ?? [], types: ['language'], props: { officialIn: ['South Africa'] }, sourceIds: ['za-government:official-language:' + normalize(name).replace(/ /g, '-')], familiaritySignals: {} }, 'words-04', 'Quartz');
+  entity.props.officialIn = ['South Africa'];
+}
+
+const semanticByCategory = {
+  'Geography': 'geography-country', 'Animals & Nature': 'science-taxonomy', 'Science & Space': 'science-space',
+  'Food & Drink': 'food-type', Music: 'music-instrument', 'Film & TV': 'film-title', 'Video Games': 'games-knowledge',
+  History: 'history-culture', Sports: 'sports-knowledge', 'Words & Books': 'books-author', 'Everyday Life': 'everyday-object',
+  'South Africa': 'south-africa-knowledge',
+};
+for (const prompt of prompts) {
+  prompt.semanticFamily ??= semanticByCategory[prompt.category] ?? 'general-knowledge';
+  prompt.questionType ??= prompt.coverage === 'finite-set' ? 'finite-specialist' : 'broad-standard';
+  prompt.southAfricaSpecific ??= prompt.category === 'South Africa' || /South Africa/i.test(prompt.text);
+  prompt.orthographic ??= false;
+  prompt.populatedPlaceQuestion ??= prompt.id === 'sa-02';
+  prompt.playabilityScore ??= 0.8;
+  const finite = coreFiniteSpecs.find(spec => spec.questionId === prompt.id);
+  if (finite) prompt.finiteSetId = finite.id;
+}
+for (const entity of entities) if (fixtureAliases[entity.name]) entity.aliases = [...new Set([...entity.aliases, ...fixtureAliases[entity.name]])];
 
 // Makhanda and its historical name Grahamstown are one place, not two answers.
 const makhanda = entities.find(entity => entity.id === 'saffilion:city:makhanda');
