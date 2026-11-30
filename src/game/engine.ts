@@ -93,7 +93,7 @@ export function validateQuestions(questions: Question[]) {
     const names = new Map<string, { points: number; canonical: string }>();
     for (const a of q.answers) {
       if (!(a.tier in TIERS) || a.points !== TIERS[a.tier]) errors.push(`${q.id}: invalid score for ${a.canonical}`);
-      if (a.raritySource !== 'model' && a.raritySource !== 'override') errors.push(`${q.id}: missing rarity metadata for ${a.canonical}`);
+      if (a.raritySource !== 'model' && a.raritySource !== 'override' && a.raritySource !== 'curated') errors.push(`${q.id}: missing rarity metadata for ${a.canonical}`);
       for (const name of [a.canonical, ...a.aliases].map(normalize)) {
         const prior = names.get(name);
         if (prior !== undefined && normalize(prior.canonical) !== normalize(a.canonical)) errors.push(`${q.id}: duplicate or conflicting answer ${name}`);

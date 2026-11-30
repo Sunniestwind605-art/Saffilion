@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs && tsc -b && vite build",
+    "build": "node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs && node scripts/validate-creative-bank.mjs && tsc -b && vite build",
     "typecheck": "tsc -b",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "data:fetch": "node scripts/fetch-data.mjs",
-    "data:build": "node scripts/expand-snapshots.mjs && node scripts/generate-questions.mjs && node scripts/collect-familiarity.mjs && node scripts/rank-rarity.mjs && node scripts/audit-rarity.mjs",
+    "data:build": "node scripts/expand-snapshots.mjs && node scripts/generate-questions.mjs && node scripts/collect-familiarity.mjs && node scripts/rank-rarity.mjs && node scripts/audit-rarity.mjs && node scripts/build-creative-bank.mjs && node scripts/validate-creative-bank.mjs",
+    "data:build-creative": "node scripts/build-creative-bank.mjs && node scripts/validate-creative-bank.mjs",
     "data:generate-questions": "node scripts/generate-questions.mjs",
     "data:research-questions": "node scripts/research-question-families.mjs",
     "data:collect-familiarity": "node scripts/collect-familiarity.mjs",
@@ -22,9 +23,9 @@
     "data:validate-finite": "node scripts/validate-finite.mjs",
     "validate:finite": "node scripts/validate-finite.mjs",
     "validate:diversity": "node scripts/validate-diversity.mjs",
-    "data:validate": "node scripts/validate-bank.mjs && node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs",
-    "validate:data": "node scripts/validate-bank.mjs && node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs && vitest run src/data/questions.test.ts",
-    "validate:questions": "node scripts/validate-bank.mjs && node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs"
+    "data:validate": "node scripts/validate-bank.mjs && node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs && node scripts/validate-creative-bank.mjs",
+    "validate:data": "node scripts/validate-bank.mjs && node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs && node scripts/validate-creative-bank.mjs && vitest run src/data/questions.test.ts",
+    "validate:questions": "node scripts/validate-bank.mjs && node scripts/validate-finite.mjs && node scripts/validate-diversity.mjs && node scripts/validate-creative-bank.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

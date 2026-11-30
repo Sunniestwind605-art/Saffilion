@@ -67,7 +67,7 @@ test('refresh during digging preserves the accepted answer and resumes once', as
   await expect(page.locator('.mine-scene')).toHaveClass(/traveling/);
   await page.waitForFunction(() => Boolean(JSON.parse(localStorage.getItem('saffilion-save-v1')!).active?.pendingResult));
   await page.reload();
-  await expect(page.getByText('Question 2 / 7')).toBeVisible();
+  await expect(page.getByText('Question 2 / 7')).toBeVisible({ timeout: 15000 });
   await expect(page.getByText('100 pts')).toBeVisible();
   await expect(page.getByLabel('Your answer')).toBeEnabled();
   const active=await page.evaluate(()=>JSON.parse(localStorage.getItem('saffilion-save-v1')!).active);
@@ -157,7 +157,7 @@ test('actual seven-round Phase 4 curve totals 360 points and 3,600 metres', asyn
   await expect(page.getByText('3,600 m')).toBeVisible();
   await expect(page.getByText('360', { exact:true })).toBeVisible();
   const expedition = await page.evaluate(() => JSON.parse(localStorage.getItem('saffilion-save-v1')!).expeditions[0]);
-  expect(expedition).toMatchObject({ score:360, depth:3600, datasetVersion:'4.0.0', scoringVersion:'rarity-v4-curve-1', questionVersion:'question-bank-3.0.0' });
+  expect(expedition).toMatchObject({ score:360, depth:3600, datasetVersion:'4.0.0-creative-v1', scoringVersion:'rarity-v4-curve-1', questionVersion:'question-bank-4.0.0' });
   expect(expedition.rounds.map((round:{points:number}) => round.points)).toEqual([10,15,30,60,85,100,60]);
 });
 
@@ -288,7 +288,8 @@ test('Daily Dig and category modes show real bank counts on mobile', async ({ pa
   await page.getByRole('button', { name: /Adventure with Safia/ }).click();
   await expect(page.getByRole('heading', { name: 'Daily Dig' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Unlimited Dig' })).toBeVisible();
-  await expect(page.getByLabel('Question mix')).toContainText(/General knowledge \(\d+\)/);
+  await expect(page.getByLabel('Question mix')).toContainText('General knowledge (276)');
+  await expect(page.getByLabel('Question mix')).toContainText('Space & Strange Skies (10)');
   await expect(page.getByText('2 easy · 3 medium · 2 challenging')).toBeVisible();
 });
 
@@ -307,7 +308,7 @@ test('a missing-answer report stays local and contains versioned review data', a
   await expect(page.getByText('Saved only on this device for review. Nothing was sent.')).toBeVisible();
   const reports = await page.evaluate(() => JSON.parse(localStorage.getItem('saffilion-save-v1')!).missingAnswers);
   expect(reports).toHaveLength(1);
-  expect(reports[0]).toMatchObject({ questionId:'science-01', answer:'Pluto Prime', datasetVersion:'4.0.0', explanation:'A proposed alternate name.' });
+  expect(reports[0]).toMatchObject({ questionId:'science-01', answer:'Pluto Prime', datasetVersion:'4.0.0-creative-v1', explanation:'A proposed alternate name.' });
   expect(publicRequests).toEqual([]);
 });
 

@@ -6,7 +6,7 @@ export const SCORING_VERSION = scoring.version;
 export const DEPTH_PER_POINT = scoring.depthPerPoint;
 export type CatId = 'pebble' | 'mochi' | 'midnight' | 'nova' | 'marmalade';
 export type Difficulty = 'easy' | 'medium' | 'challenging';
-export type RaritySource = 'model' | 'override';
+export type RaritySource = 'model' | 'override' | 'curated';
 export interface Answer { entityId: string; canonical: string; aliases: string[]; tier: Tier; points: number; raritySource: RaritySource }
 export type QuestionType = 'broad-standard' | 'finite-specialist' | 'wordplay';
 export interface Question { id: string; category: string; difficulty: Difficulty; prompt: string; mode: 'standard' | 'specialist' | 'wordplay'; coverage: 'broad' | 'finite-set' | 'curated'; answers: Answer[]; templateId?: string; semanticFamily?: string; questionType?: QuestionType; orthographic?: boolean; southAfricaSpecific?: boolean; populatedPlaceQuestion?: boolean; playabilityScore?: number; finiteSetId?: string; difficultyReason?: string; sourceIds: string[]; generationVersion?: string }

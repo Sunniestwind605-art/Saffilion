@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-11-30T17:44:25.910Z",
+  "originalQuestionsPreserved": 133,
+  "originalQuestionHash": "f23903a958fb56e8ac8c09b8efeb867d032d69df1b508cca831ffecf5f69d718",
+  "addedQuestions": 150,
+  "totalQuestions": 283,
+  "canonicalAnswerRecords": 4501,
+  "minimumAnswers": 30,
+  "maximumAnswers": 31,
+  "categoryDistribution": {
+    "Space & Strange Skies": 10,
+    "Plants, Fungi & Venom": 10,
+    "Deep Sea & Dark Places": 10,
+    "Dinosaurs, Insects & Odd Animals": 10,
+    "Myth, Monsters & Magic": 10,
+    "Warriors, Weapons & Fortresses": 10,
+    "Pirates, Spies & Lost Treasure": 10,
+    "Storms, Volcanoes & Survival": 10,
+    "Machines, Robots & Vehicles": 10,
+    "Strange Food & Flavour": 10,
+    "Festivals, Performance & Belief": 10,
+    "Games, Toys & Internet Culture": 10,
+    "Sensory & Material Oddities": 10,
+    "Strange Places & Everyday Scenes": 10,
+    "South African Wildcards": 10
+  },
+  "errors": []
+}

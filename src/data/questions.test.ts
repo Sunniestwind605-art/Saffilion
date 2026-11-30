@@ -11,6 +11,19 @@ describe('question database integrity', () => {
     expect(records).toBeGreaterThanOrEqual(12_000);
     expect(new Set(questions.map(q => q.category)).size).toBeGreaterThanOrEqual(10);
   });
+  it('adds all 150 creative questions without changing the original 133', () => {
+    expect(questions).toHaveLength(283);
+    expect(questions.slice(133).map(question => question.id)).toEqual(Array.from({ length: 150 }, (_, index) => `creative-${index + 134}`));
+    expect(questions.slice(133).every(question => question.answers.length >= 30)).toBe(true);
+    expect(questions.find(question => question.id === 'creative-134')?.prompt).toBe('Name something humans have launched beyond Earth’s atmosphere.');
+    expect(questions.find(question => question.id === 'creative-283')?.prompt).toBe('Name an isiZulu word used in South African English.');
+  });
+  it('awards more points to rarer creative answers', () => {
+    const question = questions.find(item => item.id === 'creative-224')!;
+    expect(question.answers[0]).toMatchObject({ canonical: 'Yogurt', tier: 'Pebble', points: 10 });
+    expect(question.answers.at(-1)).toMatchObject({ canonical: 'Pulque', tier: 'Stardust', points: 100 });
+    for (let index = 1; index < question.answers.length; index++) expect(question.answers[index].points).toBeGreaterThanOrEqual(question.answers[index - 1].points);
+  });
   it('keeps broad international and South African coverage', () => {
     expect(questions.filter(q => q.category === 'South Africa').length).toBeGreaterThanOrEqual(8);
     expect(questions.find(q => q.id === 'geo-01')!.answers).toHaveLength(54);

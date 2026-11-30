@@ -69,7 +69,7 @@ Generated public shards are modified extracts. GeoNames attribution and the CC B
 
 ## Phase 3 generated question bank
 
-The build-time generator combines verified entity properties into auditable question templates. It currently emits 360 generated prompts, which combine with 102 curated prompts for 462 playable questions and 233,777 canonical memberships. Generated questions store their template ID, sorted parameters, predicate, source IDs, answer count, answer-set hash, difficulty and human-readable difficulty reason.
+The checked-in bank contains 133 original prompts plus a 150-question creative expansion for 283 playable questions and 34,776 canonical memberships. The expansion source is `scripts/lib/creative-bank-source.mjs`; its generated runtime snapshot is `data/generated/creative-bank.json`. Every added prompt carries source-family metadata and at least 30 curated answers, while `scripts/validate-creative-bank.mjs` hash-locks the original 133 IDs, order, and wording.
 
 Candidates are rejected when their answer set is too small, lacks useful rarity diversity, duplicates prompt text, or has near-identical answer membership by Jaccard/smaller-set overlap. Stable IDs use `gen:v1:<template>:<sorted parameters>`. The generator fails the build unless the complete bank remains between 300 and 500 prompts and at least 100 standard prompts have 100 verified answers. Current output has 331 such standard prompts.
 

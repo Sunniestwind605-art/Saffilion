@@ -6,7 +6,7 @@ Saffilion is a cozy, mobile-first rarity-mining game made with love for Safia. A
 
 - Five selectable 48×48 canvas pixel cats with individual idle, happy, digging, and incorrect-answer reactions
 - Seven-question expeditions with reliable 30-second deadlines
-- 462 offline prompts backed by 12,000+ shared entities across geography, nature, science, food, music, film, games, history, sports, books, everyday life, and South Africa
+- 283 offline prompts backed by 17,000+ answer entities across geography, nature, science, food, mythology, space, games, history, everyday life, and South Africa
 - Deterministic Daily Digs, a 30-day practice archive, balanced 2/3/2 difficulty selection, and unlimited category play
 - A build-time template engine with quality filters, overlap detection, stable generated IDs, and a developer-only bank explorer
 - Stable entity IDs, context-aware aliases, six fixed rarity tiers, out-of-category detection, and post-submission typo correction
@@ -22,7 +22,7 @@ Saffilion is a cozy, mobile-first rarity-mining game made with love for Safia. A
 
 Rarity is a versioned, question-specific estimate built from cached reference evidence, category-aware familiarity signals, relative answer-set rank and a small audited override list. It is not live player popularity data. Pebble, Copper, Quartz, Sapphire, Amethyst, and Stardust answers are worth 10, 15, 30, 60, 85, and 100 points. Every point equals 10 metres, so a seven-Stardust expedition remains 700 points and 7,000 metres. Aliases and confirmed spelling corrections inherit the canonical entity's exact score. See [RARITY_METHODOLOGY.md](./RARITY_METHODOLOGY.md).
 
-The Phase 3 database contains 462 playable prompts, 12,964 unique entities and 233,777 canonical question-answer memberships. Of those, 331 standard questions have at least 100 verified answers. One entity can belong to several matching prompts without duplicated maintenance. Complete finite sets are intentionally not padded with false entries. See [DATA_SOURCES.md](./DATA_SOURCES.md), `data/reports/question-generation.json`, and `data/reports/question-validation.json` for the research, coverage and curation trail.
+The checked-in database contains 283 playable prompts and 34,776 canonical question-answer memberships. The original 133-question bank is hash-locked; the 150-question creative expansion adds 4,501 curated answers, with at least 30 for every new prompt. Complete finite sets are intentionally not padded with false entries. See [DATA_SOURCES.md](./DATA_SOURCES.md), `data/reports/creative-bank-validation.json`, and `data/reports/question-validation.json` for the research, coverage and curation trail.
 
 ## Run locally
 
