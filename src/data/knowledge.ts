@@ -5,9 +5,9 @@ import rawRarity from '../../data/generated/rarity-v4.json';
 import generatedPrompts from '../../data/generated/questions.json';
 import rawCreativeBank from '../../data/generated/creative-bank.json';
 
-export const DATASET_VERSION = `${rawRarity.datasetVersion}-creative-v1`;
+export const DATASET_VERSION = `${rawRarity.datasetVersion}-creative-v2`;
 export const SCORING_VERSION = rawRarity.scoringVersion;
-export const QUESTION_VERSION = 'question-bank-4.0.0';
+export const QUESTION_VERSION = 'question-bank-4.0.1';
 export const DAILY_SCHEDULE_VERSION = `daily-v2-rarity-${DATASET_VERSION}`;
 
 export type EntityValue = string | number | boolean | string[] | number[];

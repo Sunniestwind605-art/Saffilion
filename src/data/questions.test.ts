@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { questions } from './questions';
-import { validateQuestions } from '../game/engine';
+import { findAnswer, validateQuestions } from '../game/engine';
 import { entities, matchesPredicate, promptDefinitions } from './knowledge';
 
 describe('question database integrity', () => {
@@ -23,6 +23,11 @@ describe('question database integrity', () => {
     expect(question.answers[0]).toMatchObject({ canonical: 'Yogurt', tier: 'Pebble', points: 10 });
     expect(question.answers.at(-1)).toMatchObject({ canonical: 'Pulque', tier: 'Stardust', points: 100 });
     for (let index = 1; index < question.answers.length; index++) expect(question.answers[index].points).toBeGreaterThanOrEqual(question.answers[index - 1].points);
+  });
+  it('accepts torch as lighthouse equipment', () => {
+    const lighthouse = questions.find(question => question.id === 'creative-266')!;
+    expect(lighthouse.answers.find(answer => answer.canonical === 'Flashlight')?.aliases).toEqual(expect.arrayContaining(['Torch', 'Electric torch']));
+    expect(findAnswer(lighthouse, 'torch')?.canonical).toBe('Flashlight');
   });
   it('keeps broad international and South African coverage', () => {
     expect(questions.filter(q => q.category === 'South Africa').length).toBeGreaterThanOrEqual(8);

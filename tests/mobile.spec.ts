@@ -157,7 +157,7 @@ test('actual seven-round Phase 4 curve totals 360 points and 3,600 metres', asyn
   await expect(page.getByText('3,600 m')).toBeVisible();
   await expect(page.getByText('360', { exact:true })).toBeVisible();
   const expedition = await page.evaluate(() => JSON.parse(localStorage.getItem('saffilion-save-v1')!).expeditions[0]);
-  expect(expedition).toMatchObject({ score:360, depth:3600, datasetVersion:'4.0.0-creative-v1', scoringVersion:'rarity-v4-curve-1', questionVersion:'question-bank-4.0.0' });
+  expect(expedition).toMatchObject({ score:360, depth:3600, datasetVersion:'4.0.0-creative-v2', scoringVersion:'rarity-v4-curve-1', questionVersion:'question-bank-4.0.1' });
   expect(expedition.rounds.map((round:{points:number}) => round.points)).toEqual([10,15,30,60,85,100,60]);
 });
 
@@ -293,6 +293,25 @@ test('Daily Dig and category modes show real bank counts on mobile', async ({ pa
   await expect(page.getByText('2 easy · 3 medium · 2 challenging')).toBeVisible();
 });
 
+test('Quit works during a dig and returns to the main menu without saving', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('saffilion-save-v1', JSON.stringify({
+    version:1, selectedCat:'pebble', expeditions:[], questionBag:[], recentQuestions:[], missingAnswers:[], dailyRecords:[], crystals:0, unlocked:[], equipped:null, settings:{sound:false,haptics:false,reducedMotion:false,batterySaver:true},
+    active:{questionIds:['science-01','geo-01','geo-02','geo-03','geo-04','geo-05','geo-06'],round:0,results:[],deadline:Date.now()+30000,category:'All',mode:'unlimited'}
+  })));
+  await page.goto('.');
+  await page.getByLabel('Your answer').fill('Jupiter');
+  await page.getByRole('button', { name: 'Dig!' }).click();
+  await page.getByRole('button', { name: 'Quit' }).click();
+  await expect(page.getByRole('dialog', { name: 'Quit this expedition?' })).toBeVisible();
+  await page.getByRole('button', { name: 'Quit to Main Menu' }).click();
+  await expect(page.getByRole('heading', { name: 'Where shall we dig?' })).toBeVisible();
+  await page.waitForTimeout(1600);
+  await expect(page.getByRole('heading', { name: 'Where shall we dig?' })).toBeVisible();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('saffilion-save-v1')!));
+  expect(saved.active).toBeNull();
+  expect(saved.expeditions).toHaveLength(0);
+});
+
 test('a missing-answer report stays local and contains versioned review data', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('saffilion-save-v1', JSON.stringify({
     version:1, selectedCat:'pebble', expeditions:[], questionBag:[], recentQuestions:[], missingAnswers:[], dailyRecords:[], crystals:0, unlocked:[], equipped:null, settings:{sound:false,haptics:false,reducedMotion:true,batterySaver:true},
@@ -308,11 +327,11 @@ test('a missing-answer report stays local and contains versioned review data', a
   await expect(page.getByText('Saved only on this device for review. Nothing was sent.')).toBeVisible();
   const reports = await page.evaluate(() => JSON.parse(localStorage.getItem('saffilion-save-v1')!).missingAnswers);
   expect(reports).toHaveLength(1);
-  expect(reports[0]).toMatchObject({ questionId:'science-01', answer:'Pluto Prime', datasetVersion:'4.0.0-creative-v1', explanation:'A proposed alternate name.' });
+  expect(reports[0]).toMatchObject({ questionId:'science-01', answer:'Pluto Prime', datasetVersion:'4.0.0-creative-v2', explanation:'A proposed alternate name.' });
   expect(publicRequests).toEqual([]);
 });
 
-test('practice keeps the original Daily result immutable and reveals answers only afterwards', async ({ page }) => {
+test('practice keeps the original Daily result immutable without revealing answer lists', async ({ page }) => {
   const questionIds=['science-01','geo-01','geo-02','geo-03','geo-04','geo-05','geo-06'];
   await page.addInitScript(ids => localStorage.setItem('saffilion-save-v1', JSON.stringify({
     version:1, selectedCat:'pebble', expeditions:[], questionBag:[], recentQuestions:[], missingAnswers:[], crystals:0, unlocked:[], equipped:null, settings:{sound:false,haptics:false,reducedMotion:true,batterySaver:true},
@@ -327,9 +346,8 @@ test('practice keeps the original Daily result immutable and reveals answers onl
     if (index < 6) await expect(page.getByText(`Question ${index+2} / 7`)).toBeVisible();
   }
   await expect(page.getByText('Archive practice complete')).toBeVisible();
-  await page.getByRole('button', { name: 'Explore verified answers' }).first().click();
-  await expect(page.getByRole('region', { name: 'Verified alternative answers' })).toBeVisible();
-  await expect(page.getByText('What else could I have found?')).toBeVisible();
+  await expect(page.getByRole('button', { name: /verified answers/i })).toHaveCount(0);
+  await expect(page.getByRole('region', { name: 'Verified alternative answers' })).toHaveCount(0);
   const records = await page.evaluate(() => JSON.parse(localStorage.getItem('saffilion-save-v1')!).dailyRecords);
   expect(records).toHaveLength(1);
   expect(records[0]).toMatchObject({ expeditionId:'original', score:123, depth:1230 });

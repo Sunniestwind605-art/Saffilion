@@ -18981,6 +18981,13 @@
         "aliases": []
       },
       {
+        "name": "Flashlight",
+        "aliases": [
+          "Torch",
+          "Electric torch"
+        ]
+      },
+      {
         "name": "Ship radio",
         "aliases": []
       },
